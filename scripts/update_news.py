@@ -12,6 +12,7 @@ FEEDS = [
     ("Bangladesh", "The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml"),
     ("World", "BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
     ("World", "UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml"),
+    ("Politics", "BBC Politics", "https://feeds.bbci.co.uk/news/politics/rss.xml"),
     ("Business", "BBC Business", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("Sports", "ESPN", "https://www.espn.com/espn/rss/news"),
     ("Technology", "BBC Technology", "https://feeds.bbci.co.uk/news/technology/rss.xml"),
