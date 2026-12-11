@@ -24,7 +24,7 @@ HEADERS = {"User-Agent": "N24-NewsBot/1.0 (+https://n24-news-network.riteshbeghi
 
 def clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\\s+", " ", unescape(value)).strip()
+    return re.sub(r"\s+", " ", unescape(value)).strip()
 
 def child_text(node, names):
     for child in node:
