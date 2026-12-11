@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "news.json"
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
 FEEDS = [
     ("Bangladesh", "The Daily Star", "https://www.thedailystar.net/frontpage/rss.xml"),
     ("World", "BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
