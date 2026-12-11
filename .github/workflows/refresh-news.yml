@@ -24,6 +24,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Collect public RSS headlines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.8-flash
         run: python scripts/update_news.py
       - name: Commit updated feed
         run: |
