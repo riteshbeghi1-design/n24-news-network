@@ -1,6 +1,11 @@
 name: Refresh N24 news feed
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_news.py'
+      - '.github/workflows/refresh-news.yml'
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
