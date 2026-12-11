@@ -1,5 +1,35 @@
 [
   {
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T22:21:56+00:00"
+  },
+  {
+    "title": "Driving tests facing disruption from strike action next week",
+    "summary": "The action could affect a range of driving tests although theory tests will go ahead as normal.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T22:00:53+00:00"
+  },
+  {
+    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T21:49:15+00:00"
+  },
+  {
     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
     "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
     "summary_type": "publisher_excerpt",
@@ -7,7 +37,57 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T18:35:18+00:00"
+    "published_at": "2026-12-11T21:30:04+00:00"
+  },
+  {
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T21:22:27+00:00"
+  },
+  {
+    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T20:56:01+00:00"
+  },
+  {
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T19:32:10+00:00"
+  },
+  {
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T18:56:18+00:00"
+  },
+  {
+    "title": "Labour Party systems offline over weekend after data hack",
+    "summary": "The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T18:21:16+00:00"
   },
   {
     "title": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'",
@@ -28,16 +108,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T18:06:30+00:00"
-  },
-  {
-    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T17:19:25+00:00"
   },
   {
     "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
@@ -130,16 +200,6 @@
     "published_at": "2026-12-11T14:44:36+00:00"
   },
   {
-    "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-    "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T14:22:47+00:00"
-  },
-  {
     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
     "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
     "summary_type": "publisher_excerpt",
@@ -188,6 +248,66 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T12:32:25+00:00"
+  },
+  {
+    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+    "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+    "published_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+    "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+    "published_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: Syria’s fragile progress",
+    "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+    "published_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+    "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+    "published_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+    "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+    "published_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+    "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+    "published_at": "2026-12-11T12:00:00+00:00"
   },
   {
     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
@@ -278,16 +398,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T08:48:47+00:00"
-  },
-  {
-    "title": "Eritreans flee to the mountains as military call-up intensifies",
-    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T08:02:42+00:00"
   },
   {
     "title": "Take That to be honoured by Brits 'in the city where it all started'",
@@ -600,26 +710,6 @@
     "published_at": "2026-12-10T15:20:47+00:00"
   },
   {
-    "title": "Khan takes aim at false claims about London in US",
-    "summary": "A £7m campaign aims to challenge negative online disinformation about the capital.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cry8621pgvp1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T15:01:40+00:00"
-  },
-  {
-    "title": "Gatwick Airport announces £7bn investment",
-    "summary": "The airport's chief executive says this is the largest investment in Gatwick's history.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T14:54:14+00:00"
-  },
-  {
     "title": "US inflation steady at 3.7% - here's what is happening with prices",
     "summary": "US inflation eased slightly in November due to lower petrol prices.",
     "summary_type": "publisher_excerpt",
@@ -660,16 +750,6 @@
     "published_at": "2026-12-10T12:48:14+00:00"
   },
   {
-    "title": "'Toxic' council faces government intervention",
-    "summary": "Poor councillor behaviour and weak leadership have led to a toxic culture, a government review says.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmd61p1127d6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T12:28:14+00:00"
-  },
-  {
     "title": "Beverley Knight to join Legally Blonde The Musical",
     "summary": "Beverley Knight is joining the cast of the musical at the London Coliseum in the role of Paulette.",
     "summary_type": "publisher_excerpt",
@@ -690,113 +770,33 @@
     "published_at": "2026-12-10T12:03:26+00:00"
   },
   {
-    "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
-    "summary": "He is one of the show's longest-serving professional dancers and will bow out in this year's Christmas special.",
+    "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c69vw2ek217do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T11:35:03+00:00"
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+    "published_at": "2026-12-10T12:00:00+00:00"
   },
   {
-    "title": "Minister says wife's £2m stake in tech firm given NHS deal was declared correctly",
-    "summary": "Stephen Kinnock says he properly declared £2m in shares his wife reportedly owns.",
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckz745e7z2g9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T11:26:41+00:00"
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+    "published_at": "2026-12-10T12:00:00+00:00"
   },
   {
-    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-    "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+    "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+    "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T11:25:53+00:00"
-  },
-  {
-    "title": "Tax rebates to help councils clear up illegal waste sites",
-    "summary": "Landowners and farmers have criticised the government for failing to offer the rebate to other victims of waste crime.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T11:10:54+00:00"
-  },
-  {
-    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T10:10:25+00:00"
-  },
-  {
-    "title": "Turner Prize puts town in 'creative universe'",
-    "summary": "Thousands or people from all over the world visit Middlesbrough to see the Turner Prize exhibition.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/crd91p4v03k9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T10:00:11+00:00"
-  },
-  {
-    "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
-    "summary": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T08:18:07+00:00"
-  },
-  {
-    "title": "Former BBC rugby union correspondent Robertson dies, aged 81",
-    "summary": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T08:15:27+00:00"
-  },
-  {
-    "title": "'It doesn't feel real yet': Robert Pattinson on Bond - as he makes his Dune debut",
-    "summary": "He was speaking at the UK premiere for Dune: Part Three alongside co-stars Timothée Chalamet and Zendaya.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T22:53:02+00:00"
-  },
-  {
-    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-09T21:02:37+00:00"
-  },
-  {
-    "title": "Tech Life",
-    "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-08T21:00:00+00:00"
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+    "published_at": "2026-12-10T12:00:00+00:00"
   }
 ]\n
