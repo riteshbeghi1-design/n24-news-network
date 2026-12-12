@@ -1,5 +1,35 @@
 [
   {
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T07:37:42+00:00"
+  },
+  {
+    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T06:02:14+00:00"
+  },
+  {
+    "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+    "summary": "The prime minister is due to set out his long-term vision for the country next week.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T06:00:06+00:00"
+  },
+  {
     "title": "Senate passes funding bill to avert US government shutdown",
     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
     "summary_type": "publisher_excerpt",
@@ -40,16 +70,6 @@
     "published_at": "2026-12-12T01:00:00+00:00"
   },
   {
-    "title": "Ryanair reports data breach, affecting half a million passengers",
-    "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T00:28:04+00:00"
-  },
-  {
     "title": "MP Sultana quits Your Party she founded with Corbyn",
     "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
     "summary_type": "publisher_excerpt",
@@ -60,6 +80,16 @@
     "published_at": "2026-12-11T23:31:35+00:00"
   },
   {
+    "title": "We feel really old after nine years in K-pop, say Stray Kids who are all under 30",
+    "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-11T23:09:01+00:00"
+  },
+  {
     "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
     "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
     "summary_type": "publisher_excerpt",
@@ -68,16 +98,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T22:21:56+00:00"
-  },
-  {
-    "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T22:08:16+00:00"
   },
   {
     "title": "Driving tests facing disruption from strike action next week",
@@ -630,16 +650,6 @@
     "published_at": "2026-12-10T19:28:58+00:00"
   },
   {
-    "title": "President Trump is now an FBI Special Agent. What does that mean?",
-    "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-10T18:59:39+00:00"
-  },
-  {
     "title": "Lords back first stage of Parliament restoration due to cost £3bn",
     "summary": "Parliament spends £1.5 million on repairs every week, with the bill set to rise to £2m a week in future.",
     "summary_type": "publisher_excerpt",
@@ -787,16 +797,6 @@
     "category": "World",
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
-    "published_at": "2026-12-10T12:00:00+00:00"
-  },
-  {
-    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
-    "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
     "published_at": "2026-12-10T12:00:00+00:00"
   }
 ]\n
