@@ -1,5 +1,55 @@
 [
   {
+    "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+    "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T22:00:49+00:00"
+  },
+  {
+    "title": "Burnham won't walk out if Putin joins G20 via video",
+    "summary": "The prime minister tells reporters he will stay in meetings to \"call out\" Russia's invasion of Ukraine.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T21:36:18+00:00"
+  },
+  {
+    "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+    "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T21:00:24+00:00"
+  },
+  {
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T20:59:41+00:00"
+  },
+  {
+    "title": "Journey drummer Deen Castronovo dies aged 62",
+    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T20:10:42+00:00"
+  },
+  {
     "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
     "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
     "summary_type": "publisher_excerpt",
@@ -20,14 +70,14 @@
     "published_at": "2026-12-13T19:18:57+00:00"
   },
   {
-    "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
-    "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+    "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+    "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T17:44:26+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-13T19:02:42+00:00"
   },
   {
     "title": "TV actor Lee Majors dies aged 87",
@@ -88,16 +138,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-13T08:38:41+00:00"
-  },
-  {
-    "title": "What we know about the deadly Serbia factory blast",
-    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T06:34:05+00:00"
   },
   {
     "title": "Palace warning over Andrew bankers' North Korea links",
@@ -288,16 +328,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-12T12:44:39+00:00"
-  },
-  {
-    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-    "published_at": "2026-12-12T12:00:00+00:00"
   },
   {
     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -550,66 +580,6 @@
     "published_at": "2026-12-11T13:44:53+00:00"
   },
   {
-    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-    "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-    "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Syria’s fragile progress",
-    "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-    "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-    "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-    "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
     "title": "Unpublished John le Carré Smiley novel discovered",
     "summary": "The End of the Line was uncovered at the University of Oxford's Bodleian Libraries by an academic.",
     "summary_type": "publisher_excerpt",
@@ -640,16 +610,6 @@
     "published_at": "2026-12-11T10:07:51+00:00"
   },
   {
-    "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-    "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T09:45:23+00:00"
-  },
-  {
     "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
     "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
     "summary_type": "publisher_excerpt",
@@ -658,16 +618,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T09:37:02+00:00"
-  },
-  {
-    "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-    "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T08:58:59+00:00"
   },
   {
     "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
@@ -698,16 +648,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T06:20:05+00:00"
-  },
-  {
-    "title": "RAF enlists AI and lasers in £3.85bn Typhoon fighter jet maintenance deal",
-    "summary": "The MoD says the 10-year contract with BAE Systems will support 750 jobs at RAF Lossiemouth and Coningsby, as well as 450 jobs at other sites.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T06:17:49+00:00"
   },
   {
     "title": "Who is Time Person of The Year Dario Amodei?",
@@ -798,5 +738,65 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-10T16:09:02+00:00"
+  },
+  {
+    "title": "Tory anger over Reform attack on MP who missed vote for mother's funeral",
+    "summary": "Richard Holden says the advert was \"disgusting\", but Reform says it was unaware of his circumstances.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck9q82xw3ge7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T16:08:25+00:00"
+  },
+  {
+    "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+    "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T14:17:21+00:00"
+  },
+  {
+    "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+    "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T13:26:22+00:00"
+  },
+  {
+    "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+    "summary": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T12:48:14+00:00"
+  },
+  {
+    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T11:25:53+00:00"
+  },
+  {
+    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-10T10:10:25+00:00"
   }
 ]\n
