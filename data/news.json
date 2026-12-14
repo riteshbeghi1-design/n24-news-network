@@ -1,5 +1,105 @@
 [
   {
+    "title": "AJ Bell latest firm hit by suspected cyber attack",
+    "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T13:31:30+00:00"
+  },
+  {
+    "title": "Grooming gangs inquiry will confront 'heinous crimes', says chairwoman as hearings begin",
+    "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T13:12:11+00:00"
+  },
+  {
+    "title": "Lost Holbein Henry VIII portrait goes on display",
+    "summary": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T13:03:02+00:00"
+  },
+  {
+    "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
+    "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T13:02:35+00:00"
+  },
+  {
+    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T12:53:07+00:00"
+  },
+  {
+    "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+    "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T12:38:03+00:00"
+  },
+  {
+    "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+    "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T12:36:25+00:00"
+  },
+  {
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T12:31:22+00:00"
+  },
+  {
+    "title": "Serbia: UN official calls for investigation after deadly blast",
+    "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+    "published_at": "2026-12-14T12:00:00+00:00"
+  },
+  {
+    "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+    "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T11:12:55+00:00"
+  },
+  {
     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
     "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
     "summary_type": "publisher_excerpt",
@@ -8,6 +108,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T11:03:53+00:00"
+  },
+  {
+    "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+    "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T10:55:44+00:00"
   },
   {
     "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
@@ -30,16 +140,6 @@
     "published_at": "2026-12-14T10:45:40+00:00"
   },
   {
-    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T10:01:31+00:00"
-  },
-  {
     "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
     "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
     "summary_type": "publisher_excerpt",
@@ -50,16 +150,6 @@
     "published_at": "2026-12-14T10:00:36+00:00"
   },
   {
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T09:52:15+00:00"
-  },
-  {
     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
     "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
     "summary_type": "publisher_excerpt",
@@ -68,16 +158,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T09:43:56+00:00"
-  },
-  {
-    "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-    "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T09:27:11+00:00"
   },
   {
     "title": "Scores killed as earthquake strikes mountainous Chinese region",
@@ -160,16 +240,6 @@
     "published_at": "2026-12-14T04:45:19+00:00"
   },
   {
-    "title": "Survivors to address grooming gangs inquiry as public hearings begin",
-    "summary": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T02:09:48+00:00"
-  },
-  {
     "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
     "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month.",
     "summary_type": "publisher_excerpt",
@@ -188,16 +258,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T01:44:41+00:00"
-  },
-  {
-    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T01:08:02+00:00"
   },
   {
     "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
@@ -320,16 +380,6 @@
     "published_at": "2026-12-13T12:00:00+00:00"
   },
   {
-    "title": "Ocean Colour Scene pull out just hours before gig",
-    "summary": "The band apologise to fans and say they hope to reschedule the show for early 2027.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwy0z41x5v0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T11:29:59+00:00"
-  },
-  {
     "title": "The Chase star in hospital after falling ill before panto",
     "summary": "Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was \"seriously unwell\".",
     "summary_type": "publisher_excerpt",
@@ -440,16 +490,6 @@
     "published_at": "2026-12-13T00:02:27+00:00"
   },
   {
-    "title": "500 applications and no luck: A top student's battle to find a job in China",
-    "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T22:59:55+00:00"
-  },
-  {
     "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
     "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
     "summary_type": "publisher_excerpt",
@@ -520,16 +560,6 @@
     "published_at": "2026-12-12T08:06:20+00:00"
   },
   {
-    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T07:42:08+00:00"
-  },
-  {
     "title": "Lego owner set to take over UK theme park giant",
     "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
     "summary_type": "publisher_excerpt",
@@ -598,16 +628,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T21:49:15+00:00"
-  },
-  {
-    "title": "Blind BBC News correspondent has surgery to remove both eyes",
-    "summary": "Sean Dilley was born with congenital blindness and lost his remaining vision in 2014.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T21:21:32+00:00"
   },
   {
     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
@@ -778,25 +798,5 @@
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
     "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T11:15:53+00:00"
-  },
-  {
-    "title": "UK economy stalls in October but overall growth robust",
-    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T10:07:51+00:00"
   }
 ]\n
