@@ -1,26 +1,316 @@
 [
   {
-    "title": "AJ Bell latest firm hit by suspected cyber attack",
-    "summary": "The investment firm says it has \"identified a security incident\" and is contacting affected customers.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T13:31:30+00:00"
-  },
-  {
-    "title": "Grooming gangs inquiry will confront 'heinous crimes', says chairwoman as hearings begin",
+    "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
     "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T13:12:11+00:00"
+    "published_at": "2026-12-14T16:37:46+00:00"
   },
   {
-    "title": "Lost Holbein Henry VIII portrait goes on display",
+    "title": "Sources: NFL investigating leaguewide coaches' headset outage from early slate",
+    "summary": "The NFL is investigating a leaguewide outage of coaches' headsets during Sunday's games, sources told NFL Network.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50780719/sources-nfl-investigating-leaguewide-coach-headset-outage",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "With Bills in 'eerily similar' spot to last week, Allen delivers to cap comeback",
+    "summary": "Josh Allen threw for 256 yards and four touchdowns, adding a game-winning 1-yard rushing score with 21 seconds left to bring the Bills all the way back from a 17-point second-half deficit against the Packers and rectify last week's loss to the Patriots.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50777875/bills-qb-josh-allen-leads-comeback-win-packers",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Source: LB Bush, Bears' second-leading tackler, has torn ACL",
+    "summary": "Bears linebacker Devin Bush suffered a season-ending torn ACL in his right knee in Sunday's victory over the Dolphins, a source told ESPN's Adam Schefter.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50781175/source-bears-lb-devin-bush-torn-acl",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
+    "summary": "Matt LaFleur said a conversation on the headset led him to call for a 59-yard field goal attempt that ended up swinging momentum away from the Packers in their collapse against the Bills. \"Hindsight's 20/20. Wish we would've punted the football,\" he said.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Miami to host third CFP national championship game in 2030",
+    "summary": "The College Football Playoff national championship game will return to Miami for a third time in 2030, making it the first city to host the title game three times.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50781163/miami-host-third-cfp-national-championship-game-2030",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "With Deion on hand, Shedeur on mark again in another Browns win",
+    "summary": "Shedeur Sanders completed 30 of 33 passes for 235 yards and one touchdown in the Browns' 27-13 win.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Lions' Clark hopes to avoid suspension after losing his cool following ejection",
+    "summary": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Porter leads Pelicans with 28 points in winning debut",
+    "summary": "Michael Porter Jr. had 28 points in his Pelicans debut to help New Orleans snap a three-game skid with a 122-110 win over the Kings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50777507/porter-jr-leads-pelicans-28-points-winning-debut",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "⛳ From King James to 'LeAce James': LeBron has a personal first in golf",
+    "summary": "The 76ers star shared his first ace on Instagram, drawing reactions from Stephen Curry, Jamie Foxx and Callaway Golf.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50774114/lebron-james-first-hole-one",
+    "published_at": "2026-12-14T16:36:32+00:00"
+  },
+  {
+    "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+    "summary": "Lawrence has arguably played the best football of his NFL career over the past 29 games. Is he finally considered an elite QB?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+    "published_at": "2026-12-14T16:26:05+00:00"
+  },
+  {
+    "title": "Quiet by nature, loud in impact: How Patrick Graham is energizing the Steelers' defense",
+    "summary": "Entering Monday's showdown with the Jaguars (8:15 p.m. ET, ESPN), Pittsburgh's D-coordinator is \"a really good leader of men.\"",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
+    "published_at": "2026-12-14T16:26:05+00:00"
+  },
+  {
+    "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+    "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T16:23:19+00:00"
+  },
+  {
+    "title": "Despite a four-game win streak, the pressure is still on Mark Pope and Kentucky",
+    "summary": "The firestorm around Mark Pope might have calmed, for now, but the pressure is still on as conference play looms.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/mens-college-basketball/story/_/id/50777136/mark-pope-kentucky-pressure",
+    "published_at": "2026-12-14T16:19:07+00:00"
+  },
+  {
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T16:03:02+00:00"
+  },
+  {
+    "title": "At least 13 killed in armed attack in Colombia, president says",
+    "summary": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:59:13+00:00"
+  },
+  {
+    "title": "UK must build more data centres to support AI, says ex-PM Blair",
+    "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:57:56+00:00"
+  },
+  {
+    "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+    "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:57:33+00:00"
+  },
+  {
+    "title": "Ranking the best free agents, trade acquisitions and rookies in the NBA",
+    "summary": "Which offseason additions are making the biggest impact? Ben Golliver breaks down his top 20 through the first two months of 2026-27.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50771971/lebron-giannis-lamelo-rookies-top-newcomers",
+    "published_at": "2026-12-14T15:55:20+00:00"
+  },
+  {
+    "title": "'We didn't let it defeat us': The resilient Celtics bounce back in the NBA Cup",
+    "summary": "Boston had lost six of seven games before the knockout round of the NBA Cup. Now, with a trophy in hand, they know who they want to be.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50776378/how-nba-cup-run-turned-boston-celtics-season-around",
+    "published_at": "2026-12-14T15:55:20+00:00"
+  },
+  {
+    "title": "The main things to know from Sunday's Week 14 games: What we learned from 49ers, Bills and Browns wins",
+    "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+    "published_at": "2026-12-14T15:52:30+00:00"
+  },
+  {
+    "title": "Are AFC playoff teams set? Sorting Week 14 NFL overreactions",
+    "summary": "Are the Commanders playoff-bound after all? We're overreacting to Week 14.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50770748/week-14-overreactions-2026-graziano-bengals-chiefs-rematch",
+    "published_at": "2026-12-14T15:52:30+00:00"
+  },
+  {
+    "title": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
+    "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+    "published_at": "2026-12-14T15:47:03+00:00"
+  },
+  {
+    "title": "Ranking the top 50 freshmen, including 13 on CFP teams",
+    "summary": "A look at the top freshmen who will have roles in the CFP and some new QBs who round out the rankings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50732504/2026-top-50-freshman-ranking",
+    "published_at": "2026-12-14T15:45:03+00:00"
+  },
+  {
+    "title": "A deep dive into the Texas-sized chip on Texas Tech's shoulder",
+    "summary": "When Texas Tech and its brash benefactor bought their way into the college football big time, they were settling an old West Texas score.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50427039/texas-tech-puf-cody-campbell",
+    "published_at": "2026-12-14T15:45:03+00:00"
+  },
+  {
+    "title": "Trade wars, real wars and the economics of the G20",
+    "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:44:55+00:00"
+  },
+  {
+    "title": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
+    "summary": "JSN is at 1,548 yards and 14 TD catches through 13 games. Has there ever been a better WR season? Will he break the receiving record? Could he even win MVP?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+    "published_at": "2026-12-14T15:40:56+00:00"
+  },
+  {
+    "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
+    "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:08:00+00:00"
+  },
+  {
+    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T15:03:43+00:00"
+  },
+  {
+    "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+    "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T14:56:59+00:00"
+  },
+  {
+    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T14:11:36+00:00"
+  },
+  {
+    "title": "Lost Henry VIII portrait goes on display",
     "summary": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -28,16 +318,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T13:03:02+00:00"
-  },
-  {
-    "title": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
-    "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T13:02:35+00:00"
   },
   {
     "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
@@ -48,16 +328,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T12:53:07+00:00"
-  },
-  {
-    "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-    "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T12:38:03+00:00"
   },
   {
     "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
@@ -80,37 +350,7 @@
     "published_at": "2026-12-14T12:31:22+00:00"
   },
   {
-    "title": "Serbia: UN official calls for investigation after deadly blast",
-    "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-    "published_at": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "title": "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-    "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T11:12:55+00:00"
-  },
-  {
-    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-    "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T11:03:53+00:00"
-  },
-  {
-    "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+    "title": "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
     "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -138,26 +378,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cwkgrxjzdgz5o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T10:45:40+00:00"
-  },
-  {
-    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T10:00:36+00:00"
-  },
-  {
-    "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-    "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T09:43:56+00:00"
   },
   {
     "title": "Scores killed as earthquake strikes mountainous Chinese region",
@@ -210,16 +430,6 @@
     "published_at": "2026-12-14T06:11:01+00:00"
   },
   {
-    "title": "Somalia's national airline takes off again after 35 years on the ground",
-    "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T05:18:43+00:00"
-  },
-  {
     "title": "Trump to host new Israeli PM in Florida next week",
     "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
     "summary_type": "publisher_excerpt",
@@ -268,6 +478,16 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T01:07:44+00:00"
+  },
+  {
+    "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+    "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T00:28:12+00:00"
   },
   {
     "title": "Should I ask my family to pay towards Christmas dinner?",
@@ -320,16 +540,6 @@
     "published_at": "2026-12-13T20:59:41+00:00"
   },
   {
-    "title": "Journey drummer Deen Castronovo dies aged 62",
-    "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T20:10:42+00:00"
-  },
-  {
     "title": "Ten-year plan will repair 'social vandalism' of austerity, says PM",
     "summary": "No 10 says next week's blueprint will detail new powers for councils to tax empty shops, and plans for more libraries.",
     "summary_type": "publisher_excerpt",
@@ -368,16 +578,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-13T16:28:26+00:00"
-  },
-  {
-    "title": "Treating malnutrition, one child at a time in central Haiti",
-    "summary": "Around the village of Cange, Haiti, the hills are thick with vegetation, but greenery does not fill a plate.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
-    "published_at": "2026-12-13T12:00:00+00:00"
   },
   {
     "title": "The Chase star in hospital after falling ill before panto",
@@ -510,26 +710,6 @@
     "published_at": "2026-12-12T16:45:54+00:00"
   },
   {
-    "title": "‘More than a seat at the table’: Young people push for influence at first UN Youth Townhall",
-    "summary": "More than 47,000 people applied to attend the first-ever UN Youth Townhall in Germany. For those who made it, the message was clear: young people want more than an invitation to speak. They want a say in shaping the future.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168994",
-    "published_at": "2026-12-12T12:00:00+00:00"
-  },
-  {
-    "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
-    "summary": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City’s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-    "published_at": "2026-12-12T12:00:00+00:00"
-  },
-  {
     "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
     "summary": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
     "summary_type": "publisher_excerpt",
@@ -618,185 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-11T22:00:53+00:00"
-  },
-  {
-    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-    "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T21:49:15+00:00"
-  },
-  {
-    "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T20:56:01+00:00"
-  },
-  {
-    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-    "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T19:32:10+00:00"
-  },
-  {
-    "title": "Labour Party systems offline over weekend after data hack",
-    "summary": "The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T18:21:16+00:00"
-  },
-  {
-    "title": "No decision has been made on BBC funding yet, says Burnham",
-    "summary": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T18:06:30+00:00"
-  },
-  {
-    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
-    "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T16:21:44+00:00"
-  },
-  {
-    "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-    "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T16:02:35+00:00"
-  },
-  {
-    "title": "Women rough sleepers should be offered suitable places, says minister",
-    "summary": "The homelessness minister says support must be \"meaningful\", after a charity warned of \"pointless\" offers.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c893r2z3e0y0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T15:39:59+00:00"
-  },
-  {
-    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T14:55:06+00:00"
-  },
-  {
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T13:53:36+00:00"
-  },
-  {
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T13:47:05+00:00"
-  },
-  {
-    "title": "NHS contract with Palantir to cost three times original estimate",
-    "summary": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-11T13:44:53+00:00"
-  },
-  {
-    "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
-    "summary": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
-    "summary": "Escalating armed violence in Haiti’s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Syria’s fragile progress",
-    "summary": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-    "summary": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-    "summary": "The UN Security Council heard on Friday the latest updates on efforts to tackle the scourge of the Lord’s Resistance Army (LRA) and other armed groups that have been spreading terror and lawlessness in Central Africa.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-    "published_at": "2026-12-11T12:00:00+00:00"
-  },
-  {
-    "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-    "summary": "Amid a spike in Russian attacks on civilians in Ukraine, the UN World Health Organization (WHO) began delivering more than 1,100 emergency surgery kits on Friday to key medical facilities to treat injured patients during mass-casualty events.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-    "published_at": "2026-12-11T12:00:00+00:00"
   }
 ]\n
