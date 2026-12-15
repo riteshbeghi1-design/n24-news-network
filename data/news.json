@@ -1,13 +1,103 @@
 [
   {
+    "title": "Child homicide rates in Latin America and Caribbean triple global average",
+    "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
+    "published_at": "2026-12-15T12:00:00+00:00"
+  },
+  {
+    "title": "Dangerous AI incident could be weeks away, warns PM",
+    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T10:49:58+00:00"
+  },
+  {
+    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+    "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T10:48:53+00:00"
+  },
+  {
     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-    "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
+    "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T08:08:27+00:00"
+    "published_at": "2026-12-15T10:24:52+00:00"
+  },
+  {
+    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+    "summary": "The peer's interim independent report for the government reveals devastating failures in England's care system and calls for radical overhaul.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T10:02:22+00:00"
+  },
+  {
+    "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+    "summary": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T10:00:20+00:00"
+  },
+  {
+    "title": "Grieving woman's fight for law change after sister killed in crash reaches parliament",
+    "summary": "Sophie Brimble, 20, was killed in 2017 when her boyfriend Jay Bayliss crashed the car while racing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckyvdzz1lr2lo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T09:53:03+00:00"
+  },
+  {
+    "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+    "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T09:32:19+00:00"
+  },
+  {
+    "title": "UK electric vehicle sales target to be cut by government",
+    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T09:31:02+00:00"
+  },
+  {
+    "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T08:47:52+00:00"
   },
   {
     "title": "Pay growth fails to outstrip price rises for first time in more than three years",
@@ -17,17 +107,17 @@
     "category": "Business",
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T08:03:51+00:00"
+    "published_at": "2026-12-15T08:44:20+00:00"
   },
   {
-    "title": "Dangerous AI incident could be weeks aways, warns PM",
-    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+    "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+    "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T07:53:54+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T07:53:41+00:00"
   },
   {
     "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
@@ -48,16 +138,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T07:42:28+00:00"
-  },
-  {
-    "title": "Stories of social care failings enough to make blood boil, says government review",
-    "summary": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T07:03:36+00:00"
   },
   {
     "title": "Chris Mason: Burnham and Johnson in row over UK's position on Ukraine",
@@ -150,16 +230,6 @@
     "published_at": "2026-12-15T00:55:35+00:00"
   },
   {
-    "title": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
-    "summary": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T00:47:19+00:00"
-  },
-  {
     "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
     "summary": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
     "summary_type": "publisher_excerpt",
@@ -168,6 +238,16 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T00:44:10+00:00"
+  },
+  {
+    "title": "Town's police force resigns after 70-year-old woman tasered in traffic stop",
+    "summary": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T00:25:06+00:00"
   },
   {
     "title": "Will the Nvidia scandal help rival chip makers?",
@@ -190,14 +270,14 @@
     "published_at": "2026-12-14T23:27:58+00:00"
   },
   {
-    "title": "UK electric vehicle sales target to be cut by government",
-    "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+    "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+    "summary": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T22:02:39+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T23:08:01+00:00"
   },
   {
     "title": "Diplomacy and Trump branding collide at G20 summit",
@@ -248,16 +328,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T18:07:22+00:00"
-  },
-  {
-    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-    "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T18:06:30+00:00"
   },
   {
     "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
@@ -480,26 +550,6 @@
     "published_at": "2026-12-14T10:45:40+00:00"
   },
   {
-    "title": "Scores killed as earthquake strikes mountainous Chinese region",
-    "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T09:19:52+00:00"
-  },
-  {
-    "title": "Race to find survivors as dozens feared trapped in India coal mine",
-    "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T06:57:45+00:00"
-  },
-  {
     "title": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
     "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
     "summary_type": "publisher_excerpt",
@@ -618,16 +668,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-13T11:21:12+00:00"
-  },
-  {
-    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-13T10:38:08+00:00"
   },
   {
     "title": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
@@ -758,45 +798,5 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-12T11:48:31+00:00"
-  },
-  {
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T11:14:55+00:00"
-  },
-  {
-    "title": "Lego owner set to take over UK theme park giant",
-    "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T07:25:38+00:00"
-  },
-  {
-    "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-    "summary": "The prime minister is due to set out his long-term vision for the country next week.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T06:00:06+00:00"
-  },
-  {
-    "title": "Tech Now",
-    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T01:00:00+00:00"
   }
 ]\n
