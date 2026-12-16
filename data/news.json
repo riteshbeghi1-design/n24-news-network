@@ -1,13 +1,43 @@
 [
   {
-    "title": "Banksy unveils mysterious new artwork in Wales",
-    "summary": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
+    "title": "Banksy reveals he's behind 'humorous' new artwork in Wales",
+    "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Entertainment",
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T13:06:56+00:00"
+    "published_at": "2026-12-16T15:33:19+00:00"
+  },
+  {
+    "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
+    "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:28:48+00:00"
+  },
+  {
+    "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:24:44+00:00"
+  },
+  {
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:19:45+00:00"
   },
   {
     "title": "How will the BBC licence fee change?",
@@ -17,17 +47,97 @@
     "category": "Entertainment",
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T12:56:20+00:00"
+    "published_at": "2026-12-16T14:49:41+00:00"
   },
   {
-    "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
-    "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:46:00+00:00"
+  },
+  {
+    "title": "Landlords who fail to fix properties face fast-track seizure",
+    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:34:08+00:00"
+  },
+  {
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:30:12+00:00"
+  },
+  {
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T12:45:48+00:00"
+    "published_at": "2026-12-16T14:22:58+00:00"
+  },
+  {
+    "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:21:56+00:00"
+  },
+  {
+    "title": "Travelodge criticised for ending bookings for rough sleepers",
+    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:12:01+00:00"
+  },
+  {
+    "title": "Florida couple charged after pet raccoon kills baby at nursery",
+    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:08:06+00:00"
+  },
+  {
+    "title": "Meta launches changes for teens in US following $18bn settlement",
+    "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T13:31:55+00:00"
+  },
+  {
+    "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+    "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T13:27:46+00:00"
   },
   {
     "title": "Why cyber hacking is helping revive technology many thought obsolete",
@@ -60,6 +170,26 @@
     "published_at": "2026-12-16T12:01:59+00:00"
   },
   {
+    "title": "Ukraine: War and cold forced nearly 4 million to flee",
+    "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Bhutan certified malaria-free by WHO",
+    "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
     "title": "Katie Price pays tribute to mum Amy, 74, after her death",
     "summary": "Amy Price dies after suffering with terminal lung disease.",
     "summary_type": "publisher_excerpt",
@@ -70,14 +200,14 @@
     "published_at": "2026-12-16T11:57:15+00:00"
   },
   {
-    "title": "Landlords who fail to fix properties face fast-track seizure",
-    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+    "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
+    "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T11:53:50+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T11:44:47+00:00"
   },
   {
     "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
@@ -98,16 +228,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T10:58:13+00:00"
-  },
-  {
-    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T10:24:10+00:00"
   },
   {
     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -140,16 +260,6 @@
     "published_at": "2026-12-16T09:09:25+00:00"
   },
   {
-    "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
-    "summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T08:18:35+00:00"
-  },
-  {
     "title": "Tesco plans grocery deliveries by drone",
     "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
     "summary_type": "publisher_excerpt",
@@ -168,6 +278,16 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T07:42:40+00:00"
+  },
+  {
+    "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+    "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T07:38:40+00:00"
   },
   {
     "title": "'Deepfake' among 100 new AI terms developed for BSL users",
@@ -190,14 +310,14 @@
     "published_at": "2026-12-16T06:05:32+00:00"
   },
   {
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+    "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+    "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T05:55:59+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T05:41:11+00:00"
   },
   {
     "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
@@ -230,6 +350,16 @@
     "published_at": "2026-12-16T01:44:27+00:00"
   },
   {
+    "title": "US immigration agent charged with murder over Alex Pretti shooting",
+    "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T00:07:01+00:00"
+  },
+  {
     "title": "Watch: Trying out South Korea's free official AI chatbot",
     "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
     "summary_type": "publisher_excerpt",
@@ -238,16 +368,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T23:08:57+00:00"
-  },
-  {
-    "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T21:32:38+00:00"
   },
   {
     "title": "Tech Life",
@@ -304,20 +424,10 @@
     "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T18:02:43+00:00"
-  },
-  {
-    "title": "UN decries Haiti raids that killed nearly 300 people",
-    "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T17:32:27+00:00"
   },
   {
     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -338,26 +448,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T17:00:53+00:00"
-  },
-  {
-    "title": "Belgium confirms raids on houses linked to DR Congo president",
-    "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T16:49:17+00:00"
-  },
-  {
-    "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-    "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T16:49:01+00:00"
   },
   {
     "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
@@ -398,16 +488,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T15:06:25+00:00"
-  },
-  {
-    "title": "Israel and EU's top diplomats promise to repair strained relations",
-    "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T14:46:47+00:00"
   },
   {
     "title": "Car finance compensation scheme axed - how does it affect you?",
@@ -480,16 +560,6 @@
     "published_at": "2026-12-15T13:04:13+00:00"
   },
   {
-    "title": "Three people injured after planes clip tails at JFK airport in New York",
-    "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T12:51:18+00:00"
-  },
-  {
     "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
     "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
     "summary_type": "publisher_excerpt",
@@ -558,16 +628,6 @@
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
     "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-    "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T11:32:52+00:00"
   },
   {
     "title": "Top court asks for Air India crash report to be submitted confidentially",
@@ -680,16 +740,6 @@
     "published_at": "2026-12-15T07:53:08+00:00"
   },
   {
-    "title": "US signs trade deals with Vietnam and India at G20",
-    "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T04:05:57+00:00"
-  },
-  {
     "title": "First major redesign of euro banknotes revealed",
     "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
     "summary_type": "publisher_excerpt",
@@ -748,55 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T19:46:27+00:00"
-  },
-  {
-    "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-    "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T19:37:42+00:00"
-  },
-  {
-    "title": "Burnham says he would never ditch the pound in future EU reset",
-    "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T17:07:51+00:00"
-  },
-  {
-    "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
-    "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T16:37:46+00:00"
-  },
-  {
-    "title": "UK must build more data centres to support AI, says ex-PM Blair",
-    "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T15:57:56+00:00"
-  },
-  {
-    "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
-    "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T15:08:00+00:00"
   }
 ]\n
