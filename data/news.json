@@ -1,5 +1,115 @@
 [
   {
+    "title": "Banksy unveils mysterious new artwork in Wales",
+    "summary": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T13:06:56+00:00"
+  },
+  {
+    "title": "How will the BBC licence fee change?",
+    "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:56:20+00:00"
+  },
+  {
+    "title": "US envoys Kushner and Witkoff attend second day of Russia-Ukraine prisoner swap",
+    "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:45:48+00:00"
+  },
+  {
+    "title": "Why cyber hacking is helping revive technology many thought obsolete",
+    "summary": "A family business is helping Kodak's return to the international microfilm market.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:39:36+00:00"
+  },
+  {
+    "title": "What is happening to UK prices?",
+    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:28:25+00:00"
+  },
+  {
+    "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+    "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:01:59+00:00"
+  },
+  {
+    "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+    "summary": "Amy Price dies after suffering with terminal lung disease.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T11:57:15+00:00"
+  },
+  {
+    "title": "Landlords who fail to fix properties face fast-track seizure",
+    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T11:53:50+00:00"
+  },
+  {
+    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+    "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T11:21:38+00:00"
+  },
+  {
+    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T10:58:13+00:00"
+  },
+  {
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T10:24:10+00:00"
+  },
+  {
     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
     "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
     "summary_type": "publisher_excerpt",
@@ -10,17 +120,7 @@
     "published_at": "2026-12-16T10:02:36+00:00"
   },
   {
-    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T09:51:25+00:00"
-  },
-  {
-    "title": "UK inflation rate remains at 3.6%",
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
     "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -34,8 +134,8 @@
     "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T09:09:25+00:00"
   },
@@ -120,16 +220,6 @@
     "published_at": "2026-12-16T03:00:46+00:00"
   },
   {
-    "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-    "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T02:42:29+00:00"
-  },
-  {
     "title": "G20 exposes rifts between Trump and allies on Russia",
     "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
     "summary_type": "publisher_excerpt",
@@ -148,16 +238,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T23:08:57+00:00"
-  },
-  {
-    "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
-    "summary": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T22:17:57+00:00"
   },
   {
     "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -230,16 +310,6 @@
     "published_at": "2026-12-15T18:02:43+00:00"
   },
   {
-    "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-    "summary": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T18:00:45+00:00"
-  },
-  {
     "title": "UN decries Haiti raids that killed nearly 300 people",
     "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
     "summary_type": "publisher_excerpt",
@@ -308,16 +378,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T15:47:07+00:00"
-  },
-  {
-    "title": "Katie Price pays tribute to mum Amy, 74, after her death",
-    "summary": "Amy Price dies after suffering with terminal lung disease.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T15:23:55+00:00"
   },
   {
     "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
@@ -700,16 +760,6 @@
     "published_at": "2026-12-14T19:37:42+00:00"
   },
   {
-    "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-    "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T17:52:09+00:00"
-  },
-  {
     "title": "Burnham says he would never ditch the pound in future EU reset",
     "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU.",
     "summary_type": "publisher_excerpt",
@@ -740,16 +790,6 @@
     "published_at": "2026-12-14T15:57:56+00:00"
   },
   {
-    "title": "Trade wars, real wars and the economics of the G20",
-    "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T15:44:55+00:00"
-  },
-  {
     "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
     "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
     "summary_type": "publisher_excerpt",
@@ -758,45 +798,5 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T15:08:00+00:00"
-  },
-  {
-    "title": "Lost Henry VIII portrait goes on display",
-    "summary": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T13:03:02+00:00"
-  },
-  {
-    "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-    "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T12:53:07+00:00"
-  },
-  {
-    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T12:31:22+00:00"
-  },
-  {
-    "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
-    "summary": "Syrian authorities have found two more large chemical bombs of the type used in the deadly 2017 sarin attack on Khan Shaykhun, the head of the global chemical weapons watchdog told the UN Security Council on Monday, hailing the work as “successful multilateralism in action”.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169002",
-    "published_at": "2026-12-14T12:00:00+00:00"
   }
 ]\n
