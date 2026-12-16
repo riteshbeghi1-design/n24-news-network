@@ -1,13 +1,43 @@
 [
   {
-    "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    "summary": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T06:21:05+00:00"
+  },
+  {
+    "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+    "summary": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T06:05:32+00:00"
+  },
+  {
+    "title": "Government to propose £150 fee on all households to fund BBC",
+    "summary": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Business",
     "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T03:00:46+00:00"
+    "source_url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T05:59:53+00:00"
+  },
+  {
+    "title": "The key questions Lutnick could face over Nvidia scandal",
+    "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T05:55:59+00:00"
   },
   {
     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -17,7 +47,27 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T02:34:59+00:00"
+    "published_at": "2026-12-16T05:53:15+00:00"
+  },
+  {
+    "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+    "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T04:54:22+00:00"
+  },
+  {
+    "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+    "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T03:00:46+00:00"
   },
   {
     "title": "G20 exposes rifts between Trump and allies on Russia",
@@ -88,6 +138,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T19:32:53+00:00"
+  },
+  {
+    "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+    "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T19:11:15+00:00"
   },
   {
     "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
@@ -684,8 +744,8 @@
     "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-14T12:53:07+00:00"
   },
@@ -738,65 +798,5 @@
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168998",
     "published_at": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-    "summary": "Insecurity in Sudan’s Blue Nile state has displaced more than 257,000 people this year, roughly half of them children, the UN Children’s Fund, UNICEF, said on Monday in an update.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168997",
-    "published_at": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "title": "El Niño threatens more than 2 million children in Burundi",
-    "summary": "In Burundi, more than two million children face growing threats from El Niño-driven flooding, displacement and disease.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
-    "published_at": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "title": "Serbia: UN official calls for investigation after deadly blast",
-    "summary": "Senior United Nations officials have expressed solidarity with Serbia in the wake of the deadly blast at a military explosives factory near the capital, Belgrade, this past weekend, offering emergency assistance and calling for a prompt investigation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168995",
-    "published_at": "2026-12-14T12:00:00+00:00"
-  },
-  {
-    "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
-    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T10:50:02+00:00"
-  },
-  {
-    "title": "Anthropic boss says 'we don't know how' AI models work",
-    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T04:45:19+00:00"
-  },
-  {
-    "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
-    "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-14T01:44:41+00:00"
   }
 ]\n
