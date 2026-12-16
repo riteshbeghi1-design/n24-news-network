@@ -1,5 +1,95 @@
 [
   {
+    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:50:42+00:00"
+  },
+  {
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:48:51+00:00"
+  },
+  {
+    "title": "New BBC licence fee plan for every household set out by culture secretary",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:27:42+00:00"
+  },
+  {
+    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:19:43+00:00"
+  },
+  {
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T21:15:58+00:00"
+  },
+  {
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T20:46:34+00:00"
+  },
+  {
+    "title": "Police drop assault investigation into MP",
+    "summary": "Cameron Thomas rejoins Lib Dems as police take no further action.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T20:35:21+00:00"
+  },
+  {
+    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T19:41:08+00:00"
+  },
+  {
+    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T19:26:16+00:00"
+  },
+  {
     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
     "summary_type": "publisher_excerpt",
@@ -7,17 +97,7 @@
     "category": "Business",
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T18:25:15+00:00"
-  },
-  {
-    "title": "New BBC licence fee plan for every household set out by Nandy",
-    "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T18:20:26+00:00"
+    "published_at": "2026-12-16T19:05:16+00:00"
   },
   {
     "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
@@ -28,16 +108,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T18:10:29+00:00"
-  },
-  {
-    "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T18:08:21+00:00"
   },
   {
     "title": "Ex-MP guilty of sexually assaulting woman",
@@ -70,14 +140,14 @@
     "published_at": "2026-12-16T17:45:34+00:00"
   },
   {
-    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "title": "How much money will the BBC get from the new licence fee?",
+    "summary": "BBC Verify looks at how the government's proposed new system to fund the BBC, will impact the BBC’s income.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T16:54:50+00:00"
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T17:30:17+00:00"
   },
   {
     "title": "Two arrested in fraud investigation at Evri",
@@ -88,6 +158,16 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T16:53:13+00:00"
+  },
+  {
+    "title": "Full Monty club to be demolished after arson attack",
+    "summary": "Sheffield City Council say it will work to remove and preserve the club's original signage",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm2kleejp7v8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T16:42:44+00:00"
   },
   {
     "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
@@ -260,46 +340,6 @@
     "published_at": "2026-12-16T12:01:59+00:00"
   },
   {
-    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-    "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: How do we make peace last?",
-    "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Ukraine: War and cold forced nearly 4 million to flee",
-    "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Bhutan certified malaria-free by WHO",
-    "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
     "title": "Katie Price pays tribute to mum Amy, 74, after her death",
     "summary": "Amy Price dies after suffering with terminal lung disease.",
     "summary_type": "publisher_excerpt",
@@ -460,16 +500,6 @@
     "published_at": "2026-12-16T01:44:27+00:00"
   },
   {
-    "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-    "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T00:23:55+00:00"
-  },
-  {
     "title": "US immigration agent charged with murder over Alex Pretti shooting",
     "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
     "summary_type": "publisher_excerpt",
@@ -500,26 +530,6 @@
     "published_at": "2026-12-15T21:00:00+00:00"
   },
   {
-    "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
-    "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T19:11:15+00:00"
-  },
-  {
-    "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
-    "summary": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T18:51:50+00:00"
-  },
-  {
     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
     "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
     "summary_type": "publisher_excerpt",
@@ -538,16 +548,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T18:02:43+00:00"
-  },
-  {
-    "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-    "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T17:42:03+00:00"
   },
   {
     "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
@@ -660,96 +660,6 @@
     "published_at": "2026-12-15T13:04:13+00:00"
   },
   {
-    "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
-    "summary": "Artificial intelligence (AI) has immense potential to accelerate development, but growing inequalities in access and mounting safety concerns threaten to undermine its benefits, the UN General Assembly heard on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169009",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "Cuba facing its ‘most difficult year’ in decades",
-    "summary": "Health, water and food needs across Cuba have grown dramatically since US sanctions were tightened in January, in what may be the most difficult year in the country’s recent history, the UN’s top official there told journalists on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
-    "summary": "Eleven years after the Security Council first recognised that young people have a vital part to play in building lasting peace, ambassadors are meeting in New York Tuesday to take stock. There has been real progress, but young peacebuilders still too often lack influence, funding and protection – and the space to speak out is shrinking.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-    "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-    "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-    "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169005",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "Child homicide rates in Latin America and Caribbean triple global average",
-    "summary": "Homicide rates among children and adolescents in Latin America and the Caribbean are over three times the global average as armed violence shatters young lives across the region, the UN Children’s Fund (UNICEF) said in an alert published on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-    "published_at": "2026-12-15T12:00:00+00:00"
-  },
-  {
-    "title": "South Africa's poet laureate Wally Serote dies aged 82",
-    "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T11:19:06+00:00"
-  },
-  {
-    "title": "US star Dionne Warwick, 86, announces retirement from performing",
-    "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T11:08:09+00:00"
-  },
-  {
     "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
     "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +708,95 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T08:44:20+00:00"
+  },
+  {
+    "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+    "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T04:14:31+00:00"
+  },
+  {
+    "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+    "summary": "Following their third album in 2022, serious vocal problems left SOAK feeling \"cursed\" and delayed their next release by two years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T01:04:21+00:00"
+  },
+  {
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T00:57:29+00:00"
+  },
+  {
+    "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+    "summary": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T00:44:10+00:00"
+  },
+  {
+    "title": "Will the Nvidia scandal help rival chip makers?",
+    "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T00:03:13+00:00"
+  },
+  {
+    "title": "Ex-MP's face 'turned evil' before alleged groping",
+    "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T19:46:27+00:00"
+  },
+  {
+    "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+    "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T19:37:42+00:00"
+  },
+  {
+    "title": "Burnham says he would never ditch the pound in future EU reset",
+    "summary": "Burnham said his 10 year plan will lay out the \"next stage\" of Britain's relationship with the EU.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn80ep4eyx5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T17:07:51+00:00"
+  },
+  {
+    "title": "'No squeamishness' in grooming gangs inquiry, says chairwoman",
+    "summary": "Baroness Anne Longfield warns that similar abuse is \"still happening now\" as the inquiry holds its first hearing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-14T16:37:46+00:00"
   }
 ]\n
