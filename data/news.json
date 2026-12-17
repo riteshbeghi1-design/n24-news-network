@@ -1,5 +1,35 @@
 [
   {
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T21:20:29+00:00"
+  },
+  {
+    "title": "At least 13 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T20:51:07+00:00"
+  },
+  {
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+    "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T20:47:12+00:00"
+  },
+  {
     "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
     "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
     "summary_type": "publisher_excerpt",
@@ -8,26 +38,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T18:43:37+00:00"
-  },
-  {
-    "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-    "summary": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:41:42+00:00"
-  },
-  {
-    "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-    "summary": "US Commerce Secretary Howard Lutnick defended his department against claims it failed to stop Nvidia AI chip smuggling to China during Senate testimony.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:36:14+00:00"
   },
   {
     "title": "Comedian Rhod Gilbert paid off my overdraft, says BBC's Elis James",
@@ -48,116 +58,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T18:09:43+00:00"
-  },
-  {
-    "title": "CJ Carr to the Falcons? Yates predicts every Round 1 pick in his new 2027 NFL mock draft",
-    "summary": "Field Yates projects which draft prospects could go in Round 1 -- including four QBs in the top 10.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
-    "published_at": "2026-12-17T18:05:15+00:00"
-  },
-  {
-    "title": "NFL draft order dominoes: Barnwell plays out 12 scenarios for how the top five picks fall",
-    "summary": "There are nine teams with legitimate shots at picking in the top five at the draft next April. How could the final four weeks of the season shake things up?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50789931/early-2027-draft-top-five-picks-race-dolphins-chargers-titans",
-    "published_at": "2026-12-17T18:05:14+00:00"
-  },
-  {
-    "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
-    "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Crump-led Duke ends UCLA's 41-game win streak",
-    "summary": "No. 16 Duke earned a 65-56 win over No. 10 UCLA on Wednesday night, ending the Bruins' 41-game winning streak.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50805154/aaliyah-crump-duke-end-ucla-41-game-winning-streak",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Ultimate Texas wedge: Rory nearly aces 150-yard shot -- with his putter",
-    "summary": "At the Optum Golf Channel Games, Rory McIlroy delivered arguably one of his greatest shots, nearly holing a 150-yarder -- with a putter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Sources: Ovechkin, in final season, asked NHL to leave him off All-Star ballot",
-    "summary": "Alex Ovechkin confirmed he asked the NHL to leave him off the All-Star ballot, saying it \"would be not fair to take that spot\" from a more deserving candidate.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nhl/story/_/id/50809771/sources-alex-ovechkin-asked-left-nhl-all-star-ballot",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Nuggets' Jokic, Blazers' Morant fined $25K each for late-game scuffle",
-    "summary": "Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant were each fined $25,000 by the NBA for their roles in a late-game scuffle Tuesday night.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
-    "summary": "Alistair Overeem will face Errol Zimmerman on Dec. 24 in Dubai after his original opponent, Jimi Manuwa, was not medically cleared to compete.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
-    "summary": "Leaders of the College Football Playoff are strongly considering requiring Texas Tech to forfeit its first-round game at Miami on Saturday if the Red Raiders decide to play QB Thomas Castellanos while he is ruled ineligible by the NCAA, per sources.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50800050/texas-tech-forfeit-cfp-game-ineligible-castellanos-plays",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "Sources: NBA to award Vegas, Seattle franchises to Walmart heiress, Kraken owner",
-    "summary": "The NBA is expected to award the Las Vegas expansion team to Walmart heiress Nancy Walton Laurie and her husband and the Seattle expansion team to Kraken owner Samantha Holloway, sources told ESPN.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
-    "published_at": "2026-12-17T17:54:20+00:00"
-  },
-  {
-    "title": "🏀 2027 NBA draft rankings: Updated top 100 prospects",
-    "summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
-    "published_at": "2026-12-17T17:54:20+00:00"
   },
   {
     "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
@@ -200,56 +100,6 @@
     "published_at": "2026-12-17T17:21:41+00:00"
   },
   {
-    "title": "The killer mindset at the NCAA volleyball final four",
-    "summary": "Swing over the block or through? Tip or rip? Olivia Babcock, Kennedy Martin and other top NCAA volleyball attackers reveal their final calculations before takeoff.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-sports/story/_/id/50799603/2026-ncaa-volleyball-final-four-making-kill",
-    "published_at": "2026-12-17T17:13:38+00:00"
-  },
-  {
-    "title": "What to look for in the climactic last three matches of 2026",
-    "summary": "Will we see another first-time champion? Will Olivia Babcock win it all? Previewing this year's semis, finals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-sports/story/_/id/50798899/womens-volleyball-semis-championship-questions-2026",
-    "published_at": "2026-12-17T17:13:38+00:00"
-  },
-  {
-    "title": "CFB Player Rank: The top 50 players in the 2026-27 playoff",
-    "summary": "Which players lead this list? Our experts rank the top 50 players in the 2026-27 College Football Playoff.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50746106/2026-college-football-playoff-top-50-player-rank",
-    "published_at": "2026-12-17T17:13:00+00:00"
-  },
-  {
-    "title": "Inside the NBA's deal with Kawhi Leonard that iced out Steve Ballmer and the Clippers",
-    "summary": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-    "published_at": "2026-12-17T16:47:49+00:00"
-  },
-  {
-    "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
-    "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-    "published_at": "2026-12-17T16:42:53+00:00"
-  },
-  {
     "title": "Five countries first to receive cash from UN loss and damage climate fund",
     "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
     "summary_type": "publisher_excerpt",
@@ -270,7 +120,7 @@
     "published_at": "2026-12-17T16:30:26+00:00"
   },
   {
-    "title": "Keith Richards letter to Tony Blair over Iraq war released in declassified papers",
+    "title": "Keith Richards' letter to Tony Blair over Iraq war released in declassified papers",
     "summary": "Newly-released papers also show ex-Welsh MP Ann Clwyd playing a key role helping make the case for war.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -278,26 +128,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T16:05:04+00:00"
-  },
-  {
-    "title": "10 years of Kyle Shanahan: John Lynch, Brock Purdy and others share memories from his 49ers tenure",
-    "summary": "In Shanahan's 10th season as the 49ers' head coach, we asked 10 players and staffers to share top moments from the past decade.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50799583/san-francisco-49ers-kyle-shanahan-10-years-anecdotes",
-    "published_at": "2026-12-17T16:03:06+00:00"
-  },
-  {
-    "title": "'This is what we're capable of': Can the post-Mike McDaniel Chargers' offense keep rolling?",
-    "summary": "The Los Angeles offense looked impressive in its first game under Shane Day.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
-    "published_at": "2026-12-17T16:03:06+00:00"
   },
   {
     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
@@ -338,26 +168,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T14:55:05+00:00"
-  },
-  {
-    "title": "'Only Malachi Toney': Inside Miami's star receiver's startlingly quick recovery",
-    "summary": "When Toney suffered an ankle injury, doctors said he'd need more than a month to recover. He proved them wrong.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50798923/malachi-toney-miami-cfp",
-    "published_at": "2026-12-17T14:47:03+00:00"
-  },
-  {
-    "title": "'BYU took it to him': Indiana QB Josh Hoover has a chance for redemption",
-    "summary": "Hoover suffered through his worst game of last season when TCU visited Provo.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50785348/indiana-hoosiers-qb-josh-hoover-cfp",
-    "published_at": "2026-12-17T14:47:03+00:00"
   },
   {
     "title": "Former Bake Off contestant accused of having indecent child images",
@@ -520,6 +330,46 @@
     "published_at": "2026-12-17T12:02:26+00:00"
   },
   {
+    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live m",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+    "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+    "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
     "summary_type": "publisher_excerpt",
@@ -614,8 +464,8 @@
     "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T02:23:09+00:00"
   },
@@ -710,16 +560,6 @@
     "published_at": "2026-12-16T21:27:42+00:00"
   },
   {
-    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:19:43+00:00"
-  },
-  {
     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
     "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +638,165 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T14:34:08+00:00"
+  },
+  {
+    "title": "Travelodge criticised for ending bookings for rough sleepers",
+    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T14:12:01+00:00"
+  },
+  {
+    "title": "Meta launches changes for teens in US following $18bn settlement",
+    "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T13:31:55+00:00"
+  },
+  {
+    "title": "How do other countries fund public service broadcasting?",
+    "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:48:50+00:00"
+  },
+  {
+    "title": "What is happening to UK prices?",
+    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:28:25+00:00"
+  },
+  {
+    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+    "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+    "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+    "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+    "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: How do we make peace last?",
+    "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Ukraine: War and cold forced nearly 4 million to flee",
+    "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Bhutan certified malaria-free by WHO",
+    "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+    "published_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
+    "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T11:21:38+00:00"
+  },
+  {
+    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T10:58:13+00:00"
+  },
+  {
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T09:11:30+00:00"
+  },
+  {
+    "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+    "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T07:42:40+00:00"
+  },
+  {
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T06:21:05+00:00"
   }
 ]\n
