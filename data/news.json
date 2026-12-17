@@ -1,23 +1,193 @@
 [
   {
-    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-    "summary": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+    "title": "England's esports team crowned champions of Europe",
+    "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T09:58:59+00:00"
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T13:05:17+00:00"
   },
   {
-    "title": "At a glance: What's in Andy Burnham's 10 year plan?",
-    "summary": "Prime Minister Andy Burnham's 10 year plan includes announcements on transport, water and housing.",
+    "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+    "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:57:51+00:00"
+  },
+  {
+    "title": "At a glance: What's in Andy Burnham's 10-year plan?",
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T09:57:32+00:00"
+    "published_at": "2026-12-17T12:38:34+00:00"
+  },
+  {
+    "title": "PM promises free bus fares for some teens as part of 10-year plan",
+    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:33:40+00:00"
+  },
+  {
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:29:05+00:00"
+  },
+  {
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:20:07+00:00"
+  },
+  {
+    "title": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+    "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:18:37+00:00"
+  },
+  {
+    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:17:37+00:00"
+  },
+  {
+    "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+    "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:13:04+00:00"
+  },
+  {
+    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:08:21+00:00"
+  },
+  {
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:02:26+00:00"
+  },
+  {
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T11:22:57+00:00"
+  },
+  {
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T11:20:14+00:00"
+  },
+  {
+    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+    "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:59:20+00:00"
+  },
+  {
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:58:14+00:00"
+  },
+  {
+    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+    "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:55:00+00:00"
+  },
+  {
+    "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+    "summary": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:52:03+00:00"
+  },
+  {
+    "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+    "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:12:48+00:00"
+  },
+  {
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:07:16+00:00"
   },
   {
     "title": "Nigeria hit by nationwide blackout after power grid collapse",
@@ -30,36 +200,6 @@
     "published_at": "2026-12-17T09:33:39+00:00"
   },
   {
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T09:31:08+00:00"
-  },
-  {
-    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-    "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T09:14:43+00:00"
-  },
-  {
-    "title": "Free bus travel for 16 and 17-year-olds in England promised in PM's 10-year plan",
-    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T09:13:02+00:00"
-  },
-  {
     "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
     "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
     "summary_type": "publisher_excerpt",
@@ -70,14 +210,14 @@
     "published_at": "2026-12-17T07:58:48+00:00"
   },
   {
-    "title": "What we know about Andy Burnham's 10-year plan",
-    "summary": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+    "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T07:10:05+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T07:52:54+00:00"
   },
   {
     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
@@ -90,14 +230,14 @@
     "published_at": "2026-12-17T06:22:05+00:00"
   },
   {
-    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "title": "Former fighter pilot extradited from Australia to face charges in US",
+    "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T05:13:55+00:00"
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T06:05:08+00:00"
   },
   {
     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
@@ -190,27 +330,7 @@
     "published_at": "2026-12-17T00:18:13+00:00"
   },
   {
-    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:10:30+00:00"
-  },
-  {
-    "title": "Interest rate vote on knife-edge ahead of decision",
-    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:07:29+00:00"
-  },
-  {
-    "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+    "title": "How Trump's tariffs are reshaping Irish whiskey sales",
     "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -218,16 +338,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T00:01:02+00:00"
-  },
-  {
-    "title": "Latvian security guard jailed for spying for Russia",
-    "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T22:15:30+00:00"
   },
   {
     "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
@@ -294,8 +404,8 @@
     "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T18:10:29+00:00"
   },
@@ -308,16 +418,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T17:53:35+00:00"
-  },
-  {
-    "title": "Florida couple charged after pet raccoon kills baby at nursery",
-    "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T17:46:06+00:00"
   },
   {
     "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
@@ -410,26 +510,6 @@
     "published_at": "2026-12-16T14:34:08+00:00"
   },
   {
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T14:22:58+00:00"
-  },
-  {
-    "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T14:21:56+00:00"
-  },
-  {
     "title": "Travelodge criticised for ending bookings for rough sleepers",
     "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
     "summary_type": "publisher_excerpt",
@@ -448,16 +528,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T13:31:55+00:00"
-  },
-  {
-    "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-    "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T13:27:46+00:00"
   },
   {
     "title": "How do other countries fund public service broadcasting?",
@@ -570,16 +640,6 @@
     "published_at": "2026-12-16T12:00:00+00:00"
   },
   {
-    "title": "Katie Price pays tribute to mum Amy, 74, after her death",
-    "summary": "Amy Price dies after suffering with terminal lung disease.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T11:57:15+00:00"
-  },
-  {
     "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
     "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
     "summary_type": "publisher_excerpt",
@@ -610,16 +670,6 @@
     "published_at": "2026-12-16T09:11:30+00:00"
   },
   {
-    "title": "Tesco plans grocery deliveries by drone",
-    "summary": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T07:44:32+00:00"
-  },
-  {
     "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
     "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
     "summary_type": "publisher_excerpt",
@@ -640,16 +690,6 @@
     "published_at": "2026-12-16T06:21:05+00:00"
   },
   {
-    "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-    "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T05:41:11+00:00"
-  },
-  {
     "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
     "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
     "summary_type": "publisher_excerpt",
@@ -658,16 +698,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T04:54:22+00:00"
-  },
-  {
-    "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-    "summary": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T03:00:46+00:00"
   },
   {
     "title": "Watch: Trying out South Korea's free official AI chatbot",
@@ -710,26 +740,6 @@
     "published_at": "2026-12-15T17:00:53+00:00"
   },
   {
-    "title": "Line of Duty's upcoming seventh series will be its last",
-    "summary": "The final series will see the squad assigned to their most sensitive case so far, the BBC says.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T15:47:07+00:00"
-  },
-  {
-    "title": "Tesla's self-driving system approved for whole of EU",
-    "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T14:06:38+00:00"
-  },
-  {
     "title": "UK electric vehicle sales target to be cut by government",
     "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
     "summary_type": "publisher_excerpt",
@@ -738,36 +748,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-15T13:31:51+00:00"
-  },
-  {
-    "title": "Dangerous AI incident could be weeks away, warns PM",
-    "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T13:21:46+00:00"
-  },
-  {
-    "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-    "summary": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T13:07:23+00:00"
-  },
-  {
-    "title": "Clare Balding named as new Desert Island Discs presenter",
-    "summary": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T13:04:13+00:00"
   },
   {
     "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
@@ -797,6 +777,26 @@
     "category": "World",
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169008",
+    "published_at": "2026-12-15T12:00:00+00:00"
+  },
+  {
+    "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+    "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+    "published_at": "2026-12-15T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+    "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
     "published_at": "2026-12-15T12:00:00+00:00"
   }
 ]\n
