@@ -1,5 +1,115 @@
 [
   {
+    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+    "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T13:07:59+00:00"
+  },
+  {
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:49:23+00:00"
+  },
+  {
+    "title": "German states back commission to assess possible AfD ban",
+    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:44:35+00:00"
+  },
+  {
+    "title": "Eight people die as floods hit Tanzanian capital",
+    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:34:50+00:00"
+  },
+  {
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:26:05+00:00"
+  },
+  {
+    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:20:42+00:00"
+  },
+  {
+    "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+    "summary": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T11:57:00+00:00"
+  },
+  {
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T11:56:13+00:00"
+  },
+  {
+    "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+    "summary": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T11:17:04+00:00"
+  },
+  {
+    "title": "Court challenge over call for further SNP finances probe",
+    "summary": "Wings Over Scotland blogger Stuart Campbell argues that police should continue to pursue the original complaint that sparked Operation Branchform",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5y111g5wjlo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T11:05:57+00:00"
+  },
+  {
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T10:55:10+00:00"
+  },
+  {
     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
     "summary_type": "publisher_excerpt",
@@ -7,30 +117,20 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T09:47:36+00:00"
+    "published_at": "2026-12-18T10:44:25+00:00"
   },
   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T09:30:56+00:00"
-  },
-  {
-    "title": "Grand Theft Auto VI release boosts UK retail sales",
+    "title": "Flood of console sales for GTA 6 drives up UK retail activity",
     "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Business",
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T09:26:43+00:00"
+    "published_at": "2026-12-18T10:28:56+00:00"
   },
   {
-    "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+    "title": "'Consensual' path to replacing House of Lords exists, PM tells BBC",
     "summary": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -64,8 +164,8 @@
     "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T08:12:12+00:00"
   },
@@ -80,7 +180,7 @@
     "published_at": "2026-12-18T07:48:21+00:00"
   },
   {
-    "title": "Punk pioneers: The Undertones celebrate 50 years",
+    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
     "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -120,17 +220,7 @@
     "published_at": "2026-12-18T06:05:43+00:00"
   },
   {
-    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T03:13:59+00:00"
-  },
-  {
-    "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
     "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -150,16 +240,6 @@
     "published_at": "2026-12-18T02:13:28+00:00"
   },
   {
-    "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-    "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T02:02:10+00:00"
-  },
-  {
     "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
     "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
     "summary_type": "publisher_excerpt",
@@ -174,8 +254,8 @@
     "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T00:42:47+00:00"
   },
@@ -190,22 +270,12 @@
     "published_at": "2026-12-18T00:34:48+00:00"
   },
   {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:32:48+00:00"
-  },
-  {
     "title": "Amazon versus Walmart – the race for faster delivery",
     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T00:02:50+00:00"
   },
@@ -520,16 +590,6 @@
     "published_at": "2026-12-17T07:52:54+00:00"
   },
   {
-    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T06:22:05+00:00"
-  },
-  {
     "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
     "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
     "summary_type": "publisher_excerpt",
@@ -614,8 +674,8 @@
     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T00:18:13+00:00"
   },
@@ -658,16 +718,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T21:19:43+00:00"
-  },
-  {
-    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:15:58+00:00"
   },
   {
     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
@@ -748,55 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T10:58:13+00:00"
-  },
-  {
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T09:11:30+00:00"
-  },
-  {
-    "title": "Tech Life",
-    "summary": "A music streaming platform is banning fully AI-generated content.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T21:00:00+00:00"
-  },
-  {
-    "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-    "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T17:00:53+00:00"
-  },
-  {
-    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-    "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T10:02:22+00:00"
-  },
-  {
-    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T00:57:29+00:00"
   }
 ]\n
