@@ -1,43 +1,13 @@
 [
   {
-    "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-    "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+    "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+    "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T13:07:59+00:00"
-  },
-  {
-    "title": "Justin Timberlake tells documentary he was abused as a toddler",
-    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:49:23+00:00"
-  },
-  {
-    "title": "German states back commission to assess possible AfD ban",
-    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:44:35+00:00"
-  },
-  {
-    "title": "Eight people die as floods hit Tanzanian capital",
-    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:34:50+00:00"
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+    "published_at": "2026-12-18T15:47:50+00:00"
   },
   {
     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
@@ -47,7 +17,277 @@
     "category": "Technology",
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:26:05+00:00"
+    "published_at": "2026-12-18T15:20:54+00:00"
+  },
+  {
+    "title": "Aiyuk likely won't make Commanders debut this week, GM says",
+    "summary": "Commanders GM Adam Peters said he doesn't think wide receiver Brandon Aiyuk will make his season debut this week.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
+    "summary": "Arizona men's basketball coach Tommy Lloyd says he \"vehemently\" opposes the revised PCSA's proposed cap on international athletes, calling the provision \"an act of discrimination.\"",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/mens-college-basketball/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'",
+    "summary": "Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
+    "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+    "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Babcock helps Pitt get over hump, reach NCAA volleyball final for first time",
+    "summary": "Olivia Babcock had a season-high 29 kills to help Pittsburgh beat Wisconsin 3-1 to advance to the championship match of the NCAA tournament for the first time in program history.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-sports/story/_/id/50815556/pittsburgh-beats-wisconsin-first-ncaa-volleyball-women-tournament-final",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "💰 Tracking Floyd Mayweather's fortune: Billions to bankruptcy?",
+    "summary": "Creditors seek financial clarity as many of the boxer's debts and court judgments go unpaid.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/boxing/story/_/id/50811801/floyd-mayweather-creditors-demand-financial-clarity",
+    "published_at": "2026-12-18T15:20:14+00:00"
+  },
+  {
+    "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+    "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+    "published_at": "2026-12-18T15:20:13+00:00"
+  },
+  {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T15:16:26+00:00"
+  },
+  {
+    "title": "49ers ride hot start to a win over Chargers, inch closer to NFC No. 1 seed",
+    "summary": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
+    "published_at": "2026-12-18T15:11:48+00:00"
+  },
+  {
+    "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+    "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:47:37+00:00"
+  },
+  {
+    "title": "Connelly: Breaking down the keys to victory for the CFP's first-round games",
+    "summary": "We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+    "published_at": "2026-12-18T14:45:53+00:00"
+  },
+  {
+    "title": "Kirk Ferentz gets his moment in the sun",
+    "summary": "Kirk Ferentz's long Iowa tenure will enjoy its first playoff this weekend. Through it all, the coach has remained the same.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50809981/kirk-ferentz-iowa-hawkeyes-playoff",
+    "published_at": "2026-12-18T14:45:53+00:00"
+  },
+  {
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:43:54+00:00"
+  },
+  {
+    "title": "Our guide to remaining NFL Week 15 games: Matchup previews, predictions, picks and nuggets",
+    "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, key stats and more for 15 games this weekend.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+    "published_at": "2026-12-18T14:29:58+00:00"
+  },
+  {
+    "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+    "summary": "The matchup is playoff-like for both teams, so let's look back at the biggest games at MetLife Stadium.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+    "published_at": "2026-12-18T14:29:58+00:00"
+  },
+  {
+    "title": "Bobby Marks' NBA trade preview, version 1.1: Next steps for Denver, LA and every team",
+    "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+    "published_at": "2026-12-18T14:25:23+00:00"
+  },
+  {
+    "title": "Trade intel: Execs on Nuggets-Clippers deal, Cavs' options",
+    "summary": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+    "published_at": "2026-12-18T14:25:23+00:00"
+  },
+  {
+    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:21:37+00:00"
+  },
+  {
+    "title": "German states back commission to assess possible ban on far-right AfD",
+    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:01:45+00:00"
+  },
+  {
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T14:00:56+00:00"
+  },
+  {
+    "title": "Power Rankings: A lucky or unlucky player for all 32 teams",
+    "summary": "Which players are due for a rebound -- or a downturn? Here's one for each club, plus the new 1-32 poll.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+    "published_at": "2026-12-18T13:36:21+00:00"
+  },
+  {
+    "title": "Five logical trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
+    "summary": "There have already been blockbuster deals this season. Here are a handful of others that make too much sense.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
+    "published_at": "2026-12-18T13:36:21+00:00"
+  },
+  {
+    "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
+    "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
+    "published_at": "2026-12-18T12:55:01+00:00"
+  },
+  {
+    "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
+    "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+    "published_at": "2026-12-18T12:55:01+00:00"
+  },
+  {
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:49:23+00:00"
+  },
+  {
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:34:50+00:00"
   },
   {
     "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -100,27 +340,7 @@
     "published_at": "2026-12-18T11:05:57+00:00"
   },
   {
-    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T10:55:10+00:00"
-  },
-  {
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T10:44:25+00:00"
-  },
-  {
-    "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+    "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
     "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -274,8 +494,8 @@
     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T00:02:50+00:00"
   },
@@ -308,16 +528,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T22:41:04+00:00"
-  },
-  {
-    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T22:13:02+00:00"
   },
   {
     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
@@ -588,215 +798,5 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T07:52:54+00:00"
-  },
-  {
-    "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
-    "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T06:16:00+00:00"
-  },
-  {
-    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T03:28:01+00:00"
-  },
-  {
-    "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
-    "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T02:36:51+00:00"
-  },
-  {
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T02:23:09+00:00"
-  },
-  {
-    "title": "Two catchy songs, one familiar tune and a $10m dispute",
-    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:51:07+00:00"
-  },
-  {
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:19:32+00:00"
-  },
-  {
-    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-    "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:07:04+00:00"
-  },
-  {
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:59:09+00:00"
-  },
-  {
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:18:13+00:00"
-  },
-  {
-    "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:01:02+00:00"
-  },
-  {
-    "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-    "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:30:21+00:00"
-  },
-  {
-    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:27:42+00:00"
-  },
-  {
-    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:19:43+00:00"
-  },
-  {
-    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T19:41:08+00:00"
-  },
-  {
-    "title": "Ex-MP guilty of sexually assaulting woman",
-    "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T17:53:35+00:00"
-  },
-  {
-    "title": "How much will the new BBC licence fee cost and who will pay?",
-    "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:56:17+00:00"
-  },
-  {
-    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:19:45+00:00"
-  },
-  {
-    "title": "Landlords who fail to fix properties face fast-track seizure",
-    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T14:34:08+00:00"
-  },
-  {
-    "title": "How do other countries fund public service broadcasting?",
-    "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T12:48:50+00:00"
-  },
-  {
-    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-    "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T11:21:38+00:00"
-  },
-  {
-    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T10:58:13+00:00"
   }
 ]\n
