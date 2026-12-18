@@ -1,5 +1,85 @@
 [
   {
+    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T09:47:36+00:00"
+  },
+  {
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T09:30:56+00:00"
+  },
+  {
+    "title": "Grand Theft Auto VI release boosts UK retail sales",
+    "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T09:26:43+00:00"
+  },
+  {
+    "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+    "summary": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T09:17:53+00:00"
+  },
+  {
+    "title": "Palace statement was 'reasonable', Burnham says",
+    "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T08:37:28+00:00"
+  },
+  {
+    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T08:22:27+00:00"
+  },
+  {
+    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T08:12:12+00:00"
+  },
+  {
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:48:21+00:00"
+  },
+  {
     "title": "Punk pioneers: The Undertones celebrate 50 years",
     "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
     "summary_type": "publisher_excerpt",
@@ -20,7 +100,7 @@
     "published_at": "2026-12-18T07:06:04+00:00"
   },
   {
-    "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President",
+    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
     "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -28,16 +108,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T07:05:36+00:00"
-  },
-  {
-    "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
-    "summary": "Andy Burnham says that no \"rewiring\" of the country can be done without changing the Upper Chamber, amid debate over his wide-ranging 10-year plan.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T06:23:33+00:00"
   },
   {
     "title": "Tales from the shelves of a 70-year literary legacy",
@@ -48,26 +118,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/ckdd189m9q6do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T06:05:43+00:00"
-  },
-  {
-    "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T05:44:39+00:00"
-  },
-  {
-    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T05:18:13+00:00"
   },
   {
     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
@@ -140,7 +190,7 @@
     "published_at": "2026-12-18T00:34:48+00:00"
   },
   {
-    "title": "'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking",
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -170,12 +220,12 @@
     "published_at": "2026-12-18T00:01:55+00:00"
   },
   {
-    "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T23:22:33+00:00"
   },
@@ -280,6 +330,16 @@
     "published_at": "2026-12-17T17:21:41+00:00"
   },
   {
+    "title": "Scrapping Lords will ensure Scots are 'properly represented', UK government says",
+    "summary": "The Scottish secretary says Andy Burnham's 10-year plan puts Scotland \"at the heart\" of a renewed, more democratic UK but Scottish ministers are unimpressed.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmvg225pj4pzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T17:10:05+00:00"
+  },
+  {
     "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
     "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
     "summary_type": "publisher_excerpt",
@@ -298,26 +358,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/crn80qvw9dneo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T16:05:04+00:00"
-  },
-  {
-    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T15:55:52+00:00"
-  },
-  {
-    "title": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T15:54:00+00:00"
   },
   {
     "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
@@ -460,46 +500,6 @@
     "published_at": "2026-12-17T12:02:26+00:00"
   },
   {
-    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-    "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live m",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-    "published_at": "2026-12-17T12:00:00+00:00"
-  },
-  {
-    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-    "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-    "published_at": "2026-12-17T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-    "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-    "published_at": "2026-12-17T12:00:00+00:00"
-  },
-  {
-    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-    "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-    "published_at": "2026-12-17T12:00:00+00:00"
-  },
-  {
     "title": "A company has been hacked and my data has been stolen - what should I do?",
     "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
     "summary_type": "publisher_excerpt",
@@ -530,12 +530,22 @@
     "published_at": "2026-12-17T06:22:05+00:00"
   },
   {
+    "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
+    "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T06:16:00+00:00"
+  },
+  {
     "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
     "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T03:28:01+00:00"
   },
@@ -654,8 +664,8 @@
     "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T21:15:58+00:00"
   },
@@ -720,76 +730,6 @@
     "published_at": "2026-12-16T12:48:50+00:00"
   },
   {
-    "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-    "summary": "More than 30,000 people have fled violence by gangs and security forces in the Port-au-Prince area since 30 November, according to preliminary UN figures, while thousands more remain stranded in neighbouring Carrefour, where an anti-gang operation has killed nearly 300 people in nine days.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-    "summary": "Four Nepalese peacekeepers were killed early on Wednesday when their position in the Golan – a demilitarised zone along the Israel-Syria border – was struck by fire from the Israel Defence Forces.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-    "summary": "As citizens worldwide increasingly turn to protests, advocacy and litigation to address the risks posed by artificial intelligence (AI), tech companies and governments have a duty to listen and respond, UN human rights chief Volker Türk stressed at a forum in Geneva on Wednesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-    "summary": "War is being normalised and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: How do we make peace last?",
-    "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Ukraine: War and cold forced nearly 4 million to flee",
-    "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
-    "title": "Bhutan certified malaria-free by WHO",
-    "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-    "published_at": "2026-12-16T12:00:00+00:00"
-  },
-  {
     "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
     "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +738,65 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T11:21:38+00:00"
+  },
+  {
+    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T10:58:13+00:00"
+  },
+  {
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T09:11:30+00:00"
+  },
+  {
+    "title": "Tech Life",
+    "summary": "A music streaming platform is banning fully AI-generated content.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T21:00:00+00:00"
+  },
+  {
+    "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+    "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T17:00:53+00:00"
+  },
+  {
+    "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+    "summary": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T10:02:22+00:00"
+  },
+  {
+    "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+    "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T00:57:29+00:00"
   }
 ]\n
