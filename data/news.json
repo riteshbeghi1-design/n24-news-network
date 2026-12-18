@@ -7,7 +7,67 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T18:22:59+00:00"
+    "published_at": "2026-12-18T21:45:15+00:00"
+  },
+  {
+    "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T21:18:24+00:00"
+  },
+  {
+    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T20:23:54+00:00"
+  },
+  {
+    "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T19:57:35+00:00"
+  },
+  {
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T19:55:02+00:00"
+  },
+  {
+    "title": "Fresh talks on future of Chagos Islands set for new year",
+    "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T19:50:41+00:00"
+  },
+  {
+    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T19:09:26+00:00"
   },
   {
     "title": "007 will return - James Bond game sequel revealed to be in the works",
@@ -18,16 +78,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T18:08:57+00:00"
-  },
-  {
-    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T18:08:12+00:00"
   },
   {
     "title": "Tourist tax is right thing to do, mayor insists",
@@ -210,16 +260,6 @@
     "published_at": "2026-12-18T08:37:28+00:00"
   },
   {
-    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T08:22:27+00:00"
-  },
-  {
     "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
     "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
     "summary_type": "publisher_excerpt",
@@ -234,8 +274,8 @@
     "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T07:48:21+00:00"
   },
@@ -258,16 +298,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T07:06:04+00:00"
-  },
-  {
-    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-    "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:05:36+00:00"
   },
   {
     "title": "Tales from the shelves of a 70-year literary legacy",
@@ -298,16 +328,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T02:13:28+00:00"
-  },
-  {
-    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T01:30:09+00:00"
   },
   {
     "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
@@ -508,16 +528,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T14:24:29+00:00"
-  },
-  {
-    "title": "Police drop assault investigation into MP",
-    "summary": "Cameron Thomas rejoins Lib Dems as police take no further action.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cx8dvzv938yvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T14:09:36+00:00"
   },
   {
     "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -788,15 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-16T11:21:38+00:00"
-  },
-  {
-    "title": "Burnham warns AI-led cyber attacks could target bank accounts",
-    "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T10:58:13+00:00"
   }
 ]\n
