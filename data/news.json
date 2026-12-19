@@ -1,5 +1,85 @@
 [
   {
+    "title": "Tech Now",
+    "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T01:00:00+00:00"
+  },
+  {
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:33:50+00:00"
+  },
+  {
+    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:28:59+00:00"
+  },
+  {
+    "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:16:22+00:00"
+  },
+  {
+    "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:12:39+00:00"
+  },
+  {
+    "title": "A little boy's thank you letter takes this Indian film to Oscars",
+    "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T00:01:55+00:00"
+  },
+  {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T23:54:54+00:00"
+  },
+  {
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T23:01:59+00:00"
+  },
+  {
     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "summary_type": "publisher_excerpt",
@@ -18,16 +98,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T21:18:24+00:00"
-  },
-  {
-    "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T20:23:54+00:00"
   },
   {
     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
@@ -104,8 +174,8 @@
     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T16:25:48+00:00"
   },
@@ -190,16 +260,6 @@
     "published_at": "2026-12-18T12:49:23+00:00"
   },
   {
-    "title": "Eight people die as floods hit Tanzania's main city",
-    "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:34:50+00:00"
-  },
-  {
     "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
     "summary_type": "publisher_excerpt",
@@ -208,6 +268,46 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:20:42+00:00"
+  },
+  {
+    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+    "published_at": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Kanye West settles lawsuit over house music sample on Donda 2",
@@ -310,16 +410,6 @@
     "published_at": "2026-12-18T06:05:43+00:00"
   },
   {
-    "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T02:38:57+00:00"
-  },
-  {
     "title": "Crypto thefts soar past $9bn to new high, researchers say",
     "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
     "summary_type": "publisher_excerpt",
@@ -340,22 +430,12 @@
     "published_at": "2026-12-18T00:42:47+00:00"
   },
   {
-    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:34:48+00:00"
-  },
-  {
     "title": "Amazon versus Walmart – the race for faster delivery",
     "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T00:02:50+00:00"
   },
@@ -610,6 +690,46 @@
     "published_at": "2026-12-17T12:02:26+00:00"
   },
   {
+    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live m",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+    "summary": "The UN’s top peacekeeping official has urged South Sudan’s leaders to let humanitarian aid reach people safely and unimpeded, as the UN and partners launched a $1.9 billion appeal for 2027 and new figures showed a sharp rise in violence against civilians.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
+    "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+    "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+    "published_at": "2026-12-17T12:00:00+00:00"
+  },
+  {
     "title": "A company has been hacked and my data has been stolen - what should I do?",
     "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
     "summary_type": "publisher_excerpt",
@@ -678,125 +798,5 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T01:19:32+00:00"
-  },
-  {
-    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-    "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:07:04+00:00"
-  },
-  {
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:59:09+00:00"
-  },
-  {
-    "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-    "summary": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:01:02+00:00"
-  },
-  {
-    "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-    "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:30:21+00:00"
-  },
-  {
-    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:27:42+00:00"
-  },
-  {
-    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T19:41:08+00:00"
-  },
-  {
-    "title": "Ex-MP guilty of sexually assaulting woman",
-    "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T17:53:35+00:00"
-  },
-  {
-    "title": "How much will the new BBC licence fee cost and who will pay?",
-    "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:56:17+00:00"
-  },
-  {
-    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:19:45+00:00"
-  },
-  {
-    "title": "Landlords who fail to fix properties face fast-track seizure",
-    "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T14:34:08+00:00"
-  },
-  {
-    "title": "How do other countries fund public service broadcasting?",
-    "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T12:48:50+00:00"
-  },
-  {
-    "title": "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham",
-    "summary": "The leak of the memo written by the UK's ambassador to Washington came as world leaders gathered for the G20 summit.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw1l03yp549eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T11:21:38+00:00"
   }
 ]\n
