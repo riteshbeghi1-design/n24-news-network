@@ -1,13 +1,33 @@
 [
   {
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T15:05:05+00:00"
+    "published_at": "2026-12-19T17:22:40+00:00"
+  },
+  {
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T15:59:59+00:00"
+  },
+  {
+    "title": "West End star Kerry Ellis 'unnerved' after hotel staff entered room",
+    "summary": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T13:45:40+00:00"
   },
   {
     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
@@ -740,16 +760,6 @@
     "published_at": "2026-12-17T02:23:09+00:00"
   },
   {
-    "title": "Two catchy songs, one familiar tune and a $10m dispute",
-    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:51:07+00:00"
-  },
-  {
     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
     "summary_type": "publisher_excerpt",
@@ -788,15 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T00:01:02+00:00"
-  },
-  {
-    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T21:27:42+00:00"
   }
 ]\n
