@@ -1,5 +1,35 @@
 [
   {
+    "title": "Chinese premiere of Dune: Part Three cancelled",
+    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T08:04:25+00:00"
+  },
+  {
+    "title": "US says thousands of Somali refugees could be deported",
+    "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T07:27:23+00:00"
+  },
+  {
+    "title": "The council chief, the consultant and the £5k 'culture-change' chat",
+    "summary": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T06:40:47+00:00"
+  },
+  {
     "title": "Cignetti rues goal-line disaster on opening drive that sank Indiana's CFP hopes",
     "summary": "From doorstep to disaster, Indiana had the ball at the 1 on its opening drive but surrendered a 100-yard pick-six three plays later in a CFP loss to BYU.",
     "summary_type": "publisher_excerpt",
@@ -410,16 +440,6 @@
     "published_at": "2026-12-18T16:03:19+00:00"
   },
   {
-    "title": "German states back commission to assess possible ban on far-right AfD",
-    "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T15:51:58+00:00"
-  },
-  {
     "title": "Tories regain Staffordshire seat from Reform UK",
     "summary": "Winner Mark Sutton lost the Brewood seat to Chris Large in May 2025 after holding it for 12 years.",
     "summary_type": "publisher_excerpt",
@@ -464,8 +484,8 @@
     "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:49:23+00:00"
   },
@@ -478,46 +498,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:20:42+00:00"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-    "published_at": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Kanye West settles lawsuit over house music sample on Donda 2",
@@ -798,5 +778,25 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T15:34:08+00:00"
+  },
+  {
+    "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+    "summary": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T14:33:15+00:00"
+  },
+  {
+    "title": "At a glance: What's in Andy Burnham's 10-year plan?",
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T14:24:29+00:00"
   }
 ]\n
