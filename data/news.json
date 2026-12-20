@@ -1,13 +1,43 @@
 [
   {
-    "title": "Dozens injured as Israel anti-government protests turn violent",
+    "title": "Iran bans sale of GTA 6 over violence and nudity",
+    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T09:37:08+00:00"
+  },
+  {
+    "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
     "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T05:48:41+00:00"
+    "published_at": "2026-12-20T09:24:29+00:00"
+  },
+  {
+    "title": "Joanna Page says festive film and TV roles means 'I am Christmas'",
+    "summary": "Joanna Page has appeared in Christmas specials and some of the best-known films of the season.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmd7112pv143o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T08:52:15+00:00"
+  },
+  {
+    "title": "Rifts within Welsh Labour exposed as deputy contradicts leader on devolution policy",
+    "summary": "Carolyn Harris says that calls for the UK to devolve more powers to Wales is not party policy.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T08:49:42+00:00"
   },
   {
     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -60,22 +90,12 @@
     "published_at": "2026-12-20T01:15:27+00:00"
   },
   {
-    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:49:44+00:00"
-  },
-  {
     "title": "I asked an AI bot to make my phone calls. Here's what happened",
     "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T00:40:33+00:00"
   },
@@ -188,6 +208,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T13:01:23+00:00"
+  },
+  {
+    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -378,6 +408,66 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:20:42+00:00"
+  },
+  {
+    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+    "published_at": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Kanye West settles lawsuit over house music sample on Donda 2",
@@ -580,16 +670,6 @@
     "published_at": "2026-12-17T17:48:25+00:00"
   },
   {
-    "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
-    "summary": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T17:45:54+00:00"
-  },
-  {
     "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
     "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
     "summary_type": "publisher_excerpt",
@@ -718,85 +798,5 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T13:05:17+00:00"
-  },
-  {
-    "title": "PM promises free bus fares for some teens as part of 10-year plan",
-    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T12:33:40+00:00"
-  },
-  {
-    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
-    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T12:17:37+00:00"
-  },
-  {
-    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T12:02:26+00:00"
-  },
-  {
-    "title": "A company has been hacked and my data has been stolen - what should I do?",
-    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T10:07:16+00:00"
-  },
-  {
-    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T07:52:54+00:00"
-  },
-  {
-    "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
-    "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T06:16:00+00:00"
-  },
-  {
-    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T03:28:01+00:00"
-  },
-  {
-    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-    "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:07:04+00:00"
   }
 ]\n
