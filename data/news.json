@@ -1,5 +1,35 @@
 [
   {
+    "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+    "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T00:49:44+00:00"
+  },
+  {
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T00:40:33+00:00"
+  },
+  {
+    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-19T23:05:29+00:00"
+  },
+  {
     "title": "Strictly Come Dancing crowns its latest winner",
     "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
     "summary_type": "publisher_excerpt",
@@ -7,10 +37,10 @@
     "category": "Entertainment",
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T21:26:36+00:00"
+    "published_at": "2026-12-19T21:49:01+00:00"
   },
   {
-    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
     "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -88,6 +118,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T12:37:58+00:00"
+  },
+  {
+    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -180,16 +220,6 @@
     "published_at": "2026-12-19T00:33:50+00:00"
   },
   {
-    "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-    "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T00:28:59+00:00"
-  },
-  {
     "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
     "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
     "summary_type": "publisher_excerpt",
@@ -218,16 +248,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T00:12:39+00:00"
-  },
-  {
-    "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-    "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T23:01:59+00:00"
   },
   {
     "title": "Fresh talks on future of Chagos Islands set for new year",
@@ -338,6 +358,66 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:20:42+00:00"
+  },
+  {
+    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+    "published_at": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Kanye West settles lawsuit over house music sample on Donda 2",
@@ -710,93 +790,13 @@
     "published_at": "2026-12-17T12:02:26+00:00"
   },
   {
-    "title": "A company has been hacked and my data has been stolen - what should I do?",
-    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T10:07:16+00:00"
-  },
-  {
-    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+    "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+    "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live m",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T07:52:54+00:00"
-  },
-  {
-    "title": "What will Apple deal mean for publicly owned Beatles artefacts?",
-    "summary": "Questions are raised about what happens to taxpayer-owned Beatles artefacts as part of a new deal with Apple Corps.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9n7033d4ev4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T06:16:00+00:00"
-  },
-  {
-    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T03:28:01+00:00"
-  },
-  {
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T02:23:09+00:00"
-  },
-  {
-    "title": "Two catchy songs, one familiar tune and a $10m dispute",
-    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:51:07+00:00"
-  },
-  {
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:19:32+00:00"
-  },
-  {
-    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-    "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T01:07:04+00:00"
-  },
-  {
-    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T00:59:09+00:00"
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+    "published_at": "2026-12-17T12:00:00+00:00"
   }
 ]\n
