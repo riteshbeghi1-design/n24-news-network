@@ -1,13 +1,43 @@
 [
   {
-    "title": "Councils confident they can offer all rough sleepers route off street by Christmas",
-    "summary": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.",
+    "title": "Briefings against King over Lords plan are unacceptable, Rayner says",
+    "summary": "The housing secretary says an investigation is under way to find the person responsible.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T10:05:02+00:00"
+  },
+  {
+    "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T09:41:29+00:00"
+  },
+  {
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T09:28:34+00:00"
+  },
+  {
+    "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
+    "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T07:37:50+00:00"
+    "published_at": "2026-12-21T08:36:49+00:00"
   },
   {
     "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
@@ -18,16 +48,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T07:25:04+00:00"
-  },
-  {
-    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T06:32:34+00:00"
   },
   {
     "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
@@ -50,14 +70,64 @@
     "published_at": "2026-12-21T06:24:40+00:00"
   },
   {
-    "title": "Four Seasons singer Frankie Valli has died aged 92",
+    "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+    "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T06:10:07+00:00"
+  },
+  {
+    "title": "Controversial park homes fee could be scrapped",
+    "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T05:59:06+00:00"
+  },
+  {
+    "title": "Four Seasons singer Frankie Valli dies aged 92",
     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T05:35:00+00:00"
+  },
+  {
+    "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+    "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T05:29:11+00:00"
+  },
+  {
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T05:14:59+00:00"
+  },
+  {
+    "title": "China detains 60 people in diseased pork scandal",
+    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T05:06:46+00:00"
   },
   {
     "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
@@ -90,7 +160,7 @@
     "published_at": "2026-12-21T03:20:39+00:00"
   },
   {
-    "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "title": "Many at Stanford want to know why a student charged with rape returned to class",
     "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -120,22 +190,12 @@
     "published_at": "2026-12-21T00:43:14+00:00"
   },
   {
-    "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-    "summary": "Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T00:28:22+00:00"
-  },
-  {
     "title": "We're optimistic about the new Spanish government",
     "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T00:27:51+00:00"
   },
@@ -150,24 +210,14 @@
     "published_at": "2026-12-21T00:12:22+00:00"
   },
   {
-    "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
-    "summary": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster.",
+    "title": "Watch: Tomasz Schafernaker says farewell to BBC Weather",
+    "summary": "Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Entertainment",
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T23:52:22+00:00"
-  },
-  {
-    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-    "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T21:06:14+00:00"
   },
   {
     "title": "'Dunesday' helps smash US box office record with $465m weekend",
@@ -180,16 +230,6 @@
     "published_at": "2026-12-20T20:05:13+00:00"
   },
   {
-    "title": "Briefings against King over Lords plan must stop, says No 10",
-    "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T19:08:49+00:00"
-  },
-  {
     "title": "Storm to cause 'problems with Christmas travel' in the US",
     "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
     "summary_type": "publisher_excerpt",
@@ -200,16 +240,6 @@
     "published_at": "2026-12-20T18:20:30+00:00"
   },
   {
-    "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T17:12:28+00:00"
-  },
-  {
     "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
     "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
     "summary_type": "publisher_excerpt",
@@ -218,26 +248,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T16:23:27+00:00"
-  },
-  {
-    "title": "The courage to speak out and defend human rights",
-    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-    "published_at": "2026-12-20T12:00:00+00:00"
-  },
-  {
-    "title": "Jordan executes three men over deadly church shooting",
-    "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T11:32:25+00:00"
   },
   {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -280,6 +290,16 @@
     "published_at": "2026-12-20T03:56:01+00:00"
   },
   {
+    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-20T00:51:47+00:00"
+  },
+  {
     "title": "I asked an AI bot to make my phone calls. Here's what happened",
     "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
     "summary_type": "publisher_excerpt",
@@ -304,8 +324,8 @@
     "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T23:05:29+00:00"
   },
@@ -328,16 +348,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T13:17:05+00:00"
-  },
-  {
-    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -500,66 +510,6 @@
     "published_at": "2026-12-18T12:20:42+00:00"
   },
   {
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
     "title": "Court challenge over call for further SNP finances probe",
     "summary": "Wings Over Scotland blogger Stuart Campbell argues that police should continue to pursue the original complaint that sparked Operation Branchform",
     "summary_type": "publisher_excerpt",
@@ -680,16 +630,6 @@
     "published_at": "2026-12-17T23:22:33+00:00"
   },
   {
-    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-    "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T20:47:12+00:00"
-  },
-  {
     "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
     "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +738,65 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T13:05:17+00:00"
+  },
+  {
+    "title": "PM promises free bus fares for some teens as part of 10-year plan",
+    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:33:40+00:00"
+  },
+  {
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T10:07:16+00:00"
+  },
+  {
+    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T07:52:54+00:00"
+  },
+  {
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T03:28:01+00:00"
+  },
+  {
+    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T00:59:09+00:00"
+  },
+  {
+    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T19:41:08+00:00"
   }
 ]\n
