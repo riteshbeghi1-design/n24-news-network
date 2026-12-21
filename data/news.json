@@ -1,13 +1,63 @@
 [
   {
-    "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "title": "China vows measures against US laws to restrict AI chip exports",
     "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T13:12:53+00:00"
+    "published_at": "2026-12-21T15:54:41+00:00"
+  },
+  {
+    "title": "Thousands without power in northwest US as winter storm snarls travel before Christmas",
+    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T15:50:04+00:00"
+  },
+  {
+    "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+    "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T15:23:05+00:00"
+  },
+  {
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T14:53:39+00:00"
+  },
+  {
+    "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
+    "summary": "The data does not show how many people accepted offers or what they were offered.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T13:49:54+00:00"
+  },
+  {
+    "title": "Four Seasons singer Frankie Valli dies aged 92",
+    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T13:26:08+00:00"
   },
   {
     "title": "European investigators to help Serbia establish cause of deadly explosion",
@@ -50,16 +100,6 @@
     "published_at": "2026-12-21T12:47:35+00:00"
   },
   {
-    "title": "US braces for storm that could bring Christmas travel disruption",
-    "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T12:46:25+00:00"
-  },
-  {
     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
     "summary_type": "publisher_excerpt",
@@ -68,16 +108,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T12:15:31+00:00"
-  },
-  {
-    "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-    "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T11:16:21+00:00"
   },
   {
     "title": "Tina Daheley named as new BBC Breakfast host",
@@ -108,16 +138,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T10:43:28+00:00"
-  },
-  {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T10:22:56+00:00"
   },
   {
     "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
@@ -188,16 +208,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T05:59:06+00:00"
-  },
-  {
-    "title": "Four Seasons singer Frankie Valli dies aged 92",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T05:35:00+00:00"
   },
   {
     "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
@@ -310,26 +320,6 @@
     "published_at": "2026-12-20T20:05:13+00:00"
   },
   {
-    "title": "Storm to cause 'problems with Christmas travel' in the US",
-    "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T18:20:30+00:00"
-  },
-  {
-    "title": "The courage to speak out and defend human rights",
-    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-    "published_at": "2026-12-20T12:00:00+00:00"
-  },
-  {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
     "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
     "summary_type": "publisher_excerpt",
@@ -418,16 +408,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T13:17:05+00:00"
-  },
-  {
-    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -558,66 +538,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T12:20:42+00:00"
-  },
-  {
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-    "published_at": "2026-12-18T12:00:00+00:00"
   },
   {
     "title": "Court challenge over call for further SNP finances probe",
@@ -798,5 +718,85 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T15:34:08+00:00"
+  },
+  {
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T14:03:48+00:00"
+  },
+  {
+    "title": "England's esports team crowned champions of Europe",
+    "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T13:05:17+00:00"
+  },
+  {
+    "title": "PM promises free bus fares for some teens as part of 10-year plan",
+    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:33:40+00:00"
+  },
+  {
+    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T19:41:08+00:00"
+  },
+  {
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:19:45+00:00"
+  },
+  {
+    "title": "How do other countries fund public service broadcasting?",
+    "summary": "Public service broadcasters create news, education and entertainment programming across TV, radio and digital channels.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cklyw05154dyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T12:48:50+00:00"
+  },
+  {
+    "title": "Tech Life",
+    "summary": "A music streaming platform is banning fully AI-generated content.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T21:00:00+00:00"
+  },
+  {
+    "title": "Tech Now",
+    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T01:00:00+00:00"
   }
 ]\n
