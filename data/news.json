@@ -1,13 +1,193 @@
 [
   {
+    "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T21:43:20+00:00"
+  },
+  {
+    "title": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
+    "summary": "Boston College has suspended its men's hockey program until Jan. 9 over a hazing incident.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-sports/story/_/id/50850586/bc-suspends-hockey-team-jan-9-hazing",
+    "published_at": "2026-12-21T21:14:20+00:00"
+  },
+  {
+    "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
+    "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
+    "published_at": "2026-12-21T21:14:20+00:00"
+  },
+  {
+    "title": "Rangers file complaint to NHL over 'obvious' missed calls in loss to Islanders",
+    "summary": "The Rangers have lodged a complaint with the NHL in the wake of Sunday's 4-3 overtime loss vs. the rival Islanders, citing \"obvious\" missed calls by officials.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nhl/story/_/id/50850841/rangers-lodge-complaint-nhl-missed-calls-vs-isles",
+    "published_at": "2026-12-21T21:14:20+00:00"
+  },
+  {
+    "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+    "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+    "published_at": "2026-12-21T21:14:20+00:00"
+  },
+  {
+    "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
+    "summary": "Michigan quarterback Bryce Underwood is entering the NCAA transfer portal, according to his agent Brandon Grier of Equity Sports. Underwood was the No. 1 overall recruit in the 2025 class.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
+    "published_at": "2026-12-21T21:14:19+00:00"
+  },
+  {
+    "title": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
+    "summary": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
+    "published_at": "2026-12-21T21:14:19+00:00"
+  },
+  {
+    "title": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
+    "summary": "Kentucky hit No. 5 in the AP Top 25 women's basketball poll for the first time in 13 years, while the top four teams stayed the same with South Carolina at No. 1.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
+    "published_at": "2026-12-21T21:14:19+00:00"
+  },
+  {
+    "title": "Bicknell, legendary Boston College coach during Flutie era, dies at 88",
+    "summary": "Jack Bicknell, who led BC to four bowl games in his first six seasons and was the coach during Doug Flutie's Heisman Trophy-winning season in 1984, has died.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50850716/former-boston-college-coach-jack-bicknell-dies-88",
+    "published_at": "2026-12-21T21:14:19+00:00"
+  },
+  {
+    "title": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
+    "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+    "published_at": "2026-12-21T21:14:19+00:00"
+  },
+  {
     "title": "'Nothing is agreed' on budget following 'successful' talks",
-    "summary": "Finance Minister John O'Dowd says negotiations with the UK government reach a \"successful outcome\", but a final deal has yet to be agreed on.",
+    "summary": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T18:30:44+00:00"
+    "published_at": "2026-12-21T21:09:44+00:00"
+  },
+  {
+    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T20:46:23+00:00"
+  },
+  {
+    "title": "The biggest lesson from the Bucks' salary cap scandal",
+    "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+    "published_at": "2026-12-21T20:32:08+00:00"
+  },
+  {
+    "title": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
+    "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out, from 'Dog in Him' and YAC Kings, to Upset of the Year and more.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
+    "published_at": "2026-12-21T20:31:34+00:00"
+  },
+  {
+    "title": "Why Patriots have struggled to recapture their 2025 success amid a battle for a playoff spot",
+    "summary": "The Patriots' keys to success in 2025 haven't been there in 2026, leaving them at 7-6.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
+    "published_at": "2026-12-21T20:28:56+00:00"
+  },
+  {
+    "title": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
+    "summary": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+    "published_at": "2026-12-21T20:28:55+00:00"
+  },
+  {
+    "title": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
+    "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+    "published_at": "2026-12-21T20:27:31+00:00"
+  },
+  {
+    "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
+    "summary": "Our reporters react to each game on Saturday and Sunday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+    "published_at": "2026-12-21T20:27:31+00:00"
+  },
+  {
+    "title": "Banksy artwork covered by wooden box with portable toilet next to it",
+    "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T19:33:03+00:00"
   },
   {
     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -17,7 +197,67 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T17:47:35+00:00"
+    "published_at": "2026-12-21T19:12:03+00:00"
+  },
+  {
+    "title": "Two polar bears killed in Iceland after rare sighting in country",
+    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T18:58:37+00:00"
+  },
+  {
+    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T18:35:49+00:00"
+  },
+  {
+    "title": "The best freshmen, plus surprises, mid-major stars and future names to watch",
+    "summary": "Arizona's Caleb Holt tops this list of 44 freshmen who are thriving, surprising -- and waiting their turn to shine.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/mens-college-basketball/story/_/id/50841763/midseason-freshman-breakdown-best-surprises-watch",
+    "published_at": "2026-12-21T18:20:10+00:00"
+  },
+  {
+    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T17:59:27+00:00"
+  },
+  {
+    "title": "Wetzel: Be careful what you wish for. The PCSA could make this electric CFP a thing of the past",
+    "summary": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+    "published_at": "2026-12-21T17:55:19+00:00"
+  },
+  {
+    "title": "Now that the Protect College Sports Act has passed, what does it actually do?",
+    "summary": "The landmark bill is headed to the president's desk, but what's actually in it? And how will it change things?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
+    "published_at": "2026-12-21T17:10:16+00:00"
   },
   {
     "title": "Greenland's PM says plan made in case he was seized by US",
@@ -58,6 +298,26 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T14:53:39+00:00"
+  },
+  {
+    "title": "Countdown to the portal: The best available player at every position",
+    "summary": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+    "published_at": "2026-12-21T14:29:55+00:00"
+  },
+  {
+    "title": "How Martinez will be different to Pochettino for the USMNT",
+    "summary": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Sports",
+    "source": "ESPN",
+    "source_url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+    "published_at": "2026-12-21T14:17:54+00:00"
   },
   {
     "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
@@ -128,26 +388,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T12:15:31+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-    "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-    "published_at": "2026-12-21T12:00:00+00:00"
   },
   {
     "title": "Tina Daheley named as new BBC Breakfast host",
@@ -240,16 +480,6 @@
     "published_at": "2026-12-21T05:59:06+00:00"
   },
   {
-    "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
-    "summary": "Army spokesman Brigadier General Gaspard Baratuza accused the rebels of making threats against Burundi.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T05:29:11+00:00"
-  },
-  {
     "title": "China detains 60 people in diseased pork scandal",
     "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
     "summary_type": "publisher_excerpt",
@@ -258,16 +488,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T05:06:46+00:00"
-  },
-  {
-    "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-    "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T04:56:57+00:00"
   },
   {
     "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
@@ -288,16 +508,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T03:20:39+00:00"
-  },
-  {
-    "title": "Many at Stanford want to know why a student charged with rape returned to class",
-    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T02:48:47+00:00"
   },
   {
     "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -348,26 +558,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T20:05:13+00:00"
-  },
-  {
-    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-    "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-    "published_at": "2026-12-20T12:00:00+00:00"
-  },
-  {
-    "title": "The courage to speak out and defend human rights",
-    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-    "published_at": "2026-12-20T12:00:00+00:00"
   },
   {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
@@ -458,16 +648,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T13:17:05+00:00"
-  },
-  {
-    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -600,66 +780,6 @@
     "published_at": "2026-12-18T12:20:42+00:00"
   },
   {
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
-    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
-    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
-    "published_at": "2026-12-18T12:00:00+00:00"
-  },
-  {
     "title": "Court challenge over call for further SNP finances probe",
     "summary": "Wings Over Scotland blogger Stuart Campbell argues that police should continue to pursue the original complaint that sparked Operation Branchform",
     "summary_type": "publisher_excerpt",
@@ -678,125 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T10:28:56+00:00"
-  },
-  {
-    "title": "Palace statement was 'reasonable', Burnham says",
-    "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T08:37:28+00:00"
-  },
-  {
-    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T08:12:12+00:00"
-  },
-  {
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:48:21+00:00"
-  },
-  {
-    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
-    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:13:45+00:00"
-  },
-  {
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:06:04+00:00"
-  },
-  {
-    "title": "Crypto thefts soar past $9bn to new high, researchers say",
-    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T02:13:28+00:00"
-  },
-  {
-    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:42:47+00:00"
-  },
-  {
-    "title": "Amazon versus Walmart – the race for faster delivery",
-    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:02:50+00:00"
-  },
-  {
-    "title": "Why some cyclists run red lights - and what could stop them",
-    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:01:55+00:00"
-  },
-  {
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T23:22:33+00:00"
-  },
-  {
-    "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-    "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:43:37+00:00"
-  },
-  {
-    "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
-    "summary": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:04:21+00:00"
   }
 ]\n
