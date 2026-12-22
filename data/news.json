@@ -1,5 +1,35 @@
 [
   {
+    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T03:36:05+00:00"
+  },
+  {
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T02:55:57+00:00"
+  },
+  {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T01:35:15+00:00"
+  },
+  {
     "title": "'They could end up being your boss': The risks and rewards of workplace romances",
     "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
     "summary_type": "publisher_excerpt",
@@ -18,16 +48,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T23:02:47+00:00"
-  },
-  {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T22:52:24+00:00"
   },
   {
     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -78,16 +98,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T19:33:03+00:00"
-  },
-  {
-    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T19:12:03+00:00"
   },
   {
     "title": "Two polar bears killed in Iceland after rare sighting in country",
@@ -684,8 +694,8 @@
     "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T02:13:28+00:00"
   },
@@ -758,16 +768,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cmvg225pj4pzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-17T17:10:05+00:00"
-  },
-  {
-    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T14:03:48+00:00"
   },
   {
     "title": "PM promises free bus fares for some teens as part of 10-year plan",
