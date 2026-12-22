@@ -1,103 +1,53 @@
 [
   {
-    "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Business",
     "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T00:01:13+00:00"
+  },
+  {
+    "title": "Why Canada is asking citizens to keep cash on hand",
+    "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T23:02:47+00:00"
+  },
+  {
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T21:43:20+00:00"
+    "published_at": "2026-12-21T22:52:24+00:00"
   },
   {
-    "title": "Boston College suspends men's hockey team until Jan. 9 over hazing probe",
-    "summary": "Boston College has suspended its men's hockey program until Jan. 9 over a hazing incident.",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-sports/story/_/id/50850586/bc-suspends-hockey-team-jan-9-hazing",
-    "published_at": "2026-12-21T21:14:20+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T22:46:57+00:00"
   },
   {
-    "title": "Court TV: Lakers mull legal challenge amid Spectrum SportsNet's possible closure",
-    "summary": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50849289/lakers-mount-legal-challenge-amid-rsn-possible-closure",
-    "published_at": "2026-12-21T21:14:20+00:00"
-  },
-  {
-    "title": "Rangers file complaint to NHL over 'obvious' missed calls in loss to Islanders",
-    "summary": "The Rangers have lodged a complaint with the NHL in the wake of Sunday's 4-3 overtime loss vs. the rival Islanders, citing \"obvious\" missed calls by officials.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nhl/story/_/id/50850841/rangers-lodge-complaint-nhl-missed-calls-vs-isles",
-    "published_at": "2026-12-21T21:14:20+00:00"
-  },
-  {
-    "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
-    "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
-    "published_at": "2026-12-21T21:14:20+00:00"
-  },
-  {
-    "title": "Michigan QB Underwood, former No. 1 recruit, entering transfer portal",
-    "summary": "Michigan quarterback Bryce Underwood is entering the NCAA transfer portal, according to his agent Brandon Grier of Equity Sports. Underwood was the No. 1 overall recruit in the 2025 class.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50850740/michigan-qb-bryce-underwood-entering-transfer-portal",
-    "published_at": "2026-12-21T21:14:19+00:00"
-  },
-  {
-    "title": "Steelers turning to Howard as QB1 with Rudolph out with hamstring injury",
-    "summary": "The Steelers will start Will Howard at quarterback on Sunday against the Panthers, coach Mike McCarthy announced Monday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50850741/steelers-start-howard-qb-rudolph-hamstring-injured",
-    "published_at": "2026-12-21T21:14:19+00:00"
-  },
-  {
-    "title": "Kentucky hits No. 5 in AP women's basketball poll for first time in 13 years",
-    "summary": "Kentucky hit No. 5 in the AP Top 25 women's basketball poll for the first time in 13 years, while the top four teams stayed the same with South Carolina at No. 1.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years",
-    "published_at": "2026-12-21T21:14:19+00:00"
-  },
-  {
-    "title": "Bicknell, legendary Boston College coach during Flutie era, dies at 88",
-    "summary": "Jack Bicknell, who led BC to four bowl games in his first six seasons and was the coach during Doug Flutie's Heisman Trophy-winning season in 1984, has died.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50850716/former-boston-college-coach-jack-bicknell-dies-88",
-    "published_at": "2026-12-21T21:14:19+00:00"
-  },
-  {
-    "title": "🏀 AD, Embiid, Kyrie: NBA players to watch ahead of trade deadline, playoffs",
-    "summary": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
-    "published_at": "2026-12-21T21:14:19+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T22:44:35+00:00"
   },
   {
     "title": "'Nothing is agreed' on budget following 'successful' talks",
@@ -111,73 +61,13 @@
   },
   {
     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Business",
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T20:46:23+00:00"
-  },
-  {
-    "title": "The biggest lesson from the Bucks' salary cap scandal",
-    "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-    "published_at": "2026-12-21T20:32:08+00:00"
-  },
-  {
-    "title": "Connelly's alt-college football awards: Shining a light on underappreciated performers",
-    "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out, from 'Dog in Him' and YAC Kings, to Upset of the Year and more.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
-    "published_at": "2026-12-21T20:31:34+00:00"
-  },
-  {
-    "title": "Why Patriots have struggled to recapture their 2025 success amid a battle for a playoff spot",
-    "summary": "The Patriots' keys to success in 2025 haven't been there in 2026, leaving them at 7-6.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50820413/new-england-patriots-recapture-success-playoff",
-    "published_at": "2026-12-21T20:28:56+00:00"
-  },
-  {
-    "title": "No ball left behind: How Patrick Mahomes became known as the NFL's ultimate retriever",
-    "summary": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
-    "published_at": "2026-12-21T20:28:55+00:00"
-  },
-  {
-    "title": "Let's stack 12 contenders by hypothetical chances to beat the 49ers, from the Steelers to the Chiefs",
-    "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
-    "published_at": "2026-12-21T20:27:31+00:00"
-  },
-  {
-    "title": "Big wins for Lions, Broncos, Panthers? Questions for the Steelers?",
-    "summary": "Our reporters react to each game on Saturday and Sunday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-    "published_at": "2026-12-21T20:27:31+00:00"
   },
   {
     "title": "Banksy artwork covered by wooden box with portable toilet next to it",
@@ -220,16 +110,6 @@
     "published_at": "2026-12-21T18:35:49+00:00"
   },
   {
-    "title": "The best freshmen, plus surprises, mid-major stars and future names to watch",
-    "summary": "Arizona's Caleb Holt tops this list of 44 freshmen who are thriving, surprising -- and waiting their turn to shine.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/mens-college-basketball/story/_/id/50841763/midseason-freshman-breakdown-best-surprises-watch",
-    "published_at": "2026-12-21T18:20:10+00:00"
-  },
-  {
     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
     "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
     "summary_type": "publisher_excerpt",
@@ -238,26 +118,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T17:59:27+00:00"
-  },
-  {
-    "title": "Wetzel: Be careful what you wish for. The PCSA could make this electric CFP a thing of the past",
-    "summary": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
-    "published_at": "2026-12-21T17:55:19+00:00"
-  },
-  {
-    "title": "Now that the Protect College Sports Act has passed, what does it actually do?",
-    "summary": "The landmark bill is headed to the president's desk, but what's actually in it? And how will it change things?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-sports/story/_/id/50820581/protect-college-sports-act-explained",
-    "published_at": "2026-12-21T17:10:16+00:00"
   },
   {
     "title": "Greenland's PM says plan made in case he was seized by US",
@@ -274,8 +134,8 @@
     "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T15:54:41+00:00"
   },
@@ -288,36 +148,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T15:23:05+00:00"
-  },
-  {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T14:53:39+00:00"
-  },
-  {
-    "title": "Countdown to the portal: The best available player at every position",
-    "summary": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-    "published_at": "2026-12-21T14:29:55+00:00"
-  },
-  {
-    "title": "How Martinez will be different to Pochettino for the USMNT",
-    "summary": "The U.S. Soccer Federation's hiring of Roberto Martínez is mainly about getting the team into the quarterfinals of a World Cup. Can he improve on Mauricio Pochettino's foundations?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Sports",
-    "source": "ESPN",
-    "source_url": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
-    "published_at": "2026-12-21T14:17:54+00:00"
   },
   {
     "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
@@ -434,8 +264,8 @@
     "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Politics",
+    "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T09:28:34+00:00"
   },
@@ -480,14 +310,14 @@
     "published_at": "2026-12-21T05:59:06+00:00"
   },
   {
-    "title": "China detains 60 people in diseased pork scandal",
-    "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
+    "title": "TV stars inspired by girl, 10, for Christmas song",
+    "summary": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T05:06:46+00:00"
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T05:45:19+00:00"
   },
   {
     "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
@@ -798,5 +628,175 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T10:28:56+00:00"
+  },
+  {
+    "title": "Palace statement was 'reasonable', Burnham says",
+    "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T08:37:28+00:00"
+  },
+  {
+    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T08:12:12+00:00"
+  },
+  {
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:48:21+00:00"
+  },
+  {
+    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:13:45+00:00"
+  },
+  {
+    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:06:04+00:00"
+  },
+  {
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T02:13:28+00:00"
+  },
+  {
+    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T00:42:47+00:00"
+  },
+  {
+    "title": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T00:02:50+00:00"
+  },
+  {
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T00:01:55+00:00"
+  },
+  {
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T23:22:33+00:00"
+  },
+  {
+    "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
+    "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T18:43:37+00:00"
+  },
+  {
+    "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
+    "summary": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T18:04:21+00:00"
+  },
+  {
+    "title": "Scrapping Lords will ensure Scots are 'properly represented', UK government says",
+    "summary": "The Scottish secretary says Andy Burnham's 10-year plan puts Scotland \"at the heart\" of a renewed, more democratic UK but Scottish ministers are unimpressed.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmvg225pj4pzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T17:10:05+00:00"
+  },
+  {
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T14:03:48+00:00"
+  },
+  {
+    "title": "PM promises free bus fares for some teens as part of 10-year plan",
+    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-17T12:33:40+00:00"
+  },
+  {
+    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T19:41:08+00:00"
+  },
+  {
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:19:45+00:00"
   }
 ]\n
