@@ -1,13 +1,63 @@
 [
   {
-    "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-    "summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:57:35+00:00"
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:51:34+00:00"
+  },
+  {
+    "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+    "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:40:31+00:00"
+  },
+  {
+    "title": "Swinney condemns abuse of staff amid NHS Grampian crisis",
+    "summary": "NHS Grampian has dominated headlines since a scathing report was released last month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9p881pyzmdgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:31:51+00:00"
+  },
+  {
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:18:27+00:00"
+  },
+  {
+    "title": "Festive 1p supermarket veg sale causes farmer fury",
+    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:02:11+00:00"
+  },
+  {
+    "title": "Major Xbox outage stops some gamers from logging in and playing games",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T15:01:38+00:00"
   },
   {
     "title": "Burnham urges Stormont parties to agree multi-year budget",
@@ -17,7 +67,77 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:52:32+00:00"
+    "published_at": "2026-12-22T14:57:39+00:00"
+  },
+  {
+    "title": "Reform councillor charged over election papers",
+    "summary": "Ryan Coogan is charged with making a false statement in a nomination paper.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T14:54:54+00:00"
+  },
+  {
+    "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
+    "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T14:47:42+00:00"
+  },
+  {
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T14:38:28+00:00"
+  },
+  {
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T14:07:48+00:00"
+  },
+  {
+    "title": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
+    "summary": "First Minister Rhun ap Iorwerth has said his government was not consulted before the plan's launch.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6qjjrd8qw05o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T13:59:19+00:00"
+  },
+  {
+    "title": "Paedophile ex-MP Donaldson is 'skilled manipulator', review finds",
+    "summary": "The report into his time in the UUP was commissioned after his conviction for child sex offences.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6rmm23eekjxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T13:59:04+00:00"
+  },
+  {
+    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T12:57:35+00:00"
   },
   {
     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
@@ -40,24 +160,24 @@
     "published_at": "2026-12-22T12:47:13+00:00"
   },
   {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "title": "Protests over council's asylum housing vote",
+    "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:47:12+00:00"
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T12:42:43+00:00"
   },
   {
-    "title": "Major Xbox outage stops some gamers from logging in and playing games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "title": "Actor 'giddy' at seeing himself in Adrian Mole",
+    "summary": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:44:31+00:00"
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T12:42:37+00:00"
   },
   {
     "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
@@ -70,24 +190,14 @@
     "published_at": "2026-12-22T12:42:34+00:00"
   },
   {
-    "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-    "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:18:40+00:00"
-  },
-  {
-    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:11:00+00:00"
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "published_at": "2026-12-22T12:00:00+00:00"
   },
   {
     "title": "As super El Niño peaks, impact will last through 2027",
@@ -220,26 +330,6 @@
     "published_at": "2026-12-22T07:28:17+00:00"
   },
   {
-    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T06:00:17+00:00"
-  },
-  {
-    "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
-    "summary": "As the government considers benefit reforms, we meet young people trying to overcome barriers to work.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T06:00:13+00:00"
-  },
-  {
     "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
     "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
     "summary_type": "publisher_excerpt",
@@ -274,8 +364,8 @@
     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T22:46:57+00:00"
   },
@@ -320,6 +410,16 @@
     "published_at": "2026-12-21T17:59:27+00:00"
   },
   {
+    "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+    "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T17:38:19+00:00"
+  },
+  {
     "title": "Greenland's PM says plan made in case he was seized by US",
     "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
     "summary_type": "publisher_excerpt",
@@ -354,20 +454,10 @@
     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T13:26:08+00:00"
-  },
-  {
-    "title": "European investigators to help Serbia establish cause of deadly explosion",
-    "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T13:08:30+00:00"
   },
   {
     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
@@ -388,6 +478,16 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T12:58:47+00:00"
+  },
+  {
+    "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+    "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T12:31:25+00:00"
   },
   {
     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
@@ -510,6 +610,16 @@
     "published_at": "2026-12-21T06:31:12+00:00"
   },
   {
+    "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T06:24:40+00:00"
+  },
+  {
     "title": "Controversial park homes fee could be scrapped",
     "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
     "summary_type": "publisher_excerpt",
@@ -610,16 +720,6 @@
     "published_at": "2026-12-20T08:49:42+00:00"
   },
   {
-    "title": "Historic hall 'perfect spooky setting for film'",
-    "summary": "Charles Dicken's adapted story - The Bride's Chamber - debuts on BBC Two.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9ly4820d441o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T07:57:11+00:00"
-  },
-  {
     "title": "Chinese premiere of Dune: Part Three cancelled",
     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
     "summary_type": "publisher_excerpt",
@@ -660,26 +760,6 @@
     "published_at": "2026-12-19T23:05:29+00:00"
   },
   {
-    "title": "Strictly Come Dancing crowns its latest winner",
-    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T21:49:01+00:00"
-  },
-  {
-    "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-    "summary": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T13:17:05+00:00"
-  },
-  {
     "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
     "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
     "summary_type": "publisher_excerpt",
@@ -690,26 +770,6 @@
     "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
-    "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
-    "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T11:30:36+00:00"
-  },
-  {
-    "title": "The council chief, the consultant and the £5k 'culture-change' chat",
-    "summary": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T06:40:47+00:00"
-  },
-  {
     "title": "Tech Now",
     "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
     "summary_type": "publisher_excerpt",
@@ -718,16 +778,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T01:00:00+00:00"
-  },
-  {
-    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T00:27:37+00:00"
   },
   {
     "title": "Fresh talks on future of Chagos Islands set for new year",
@@ -748,55 +798,5 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T18:08:57+00:00"
-  },
-  {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T16:25:48+00:00"
-  },
-  {
-    "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-    "summary": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T16:03:19+00:00"
-  },
-  {
-    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T15:20:54+00:00"
-  },
-  {
-    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:20:42+00:00"
-  },
-  {
-    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
-    "published_at": "2026-12-18T12:00:00+00:00"
   }
 ]\n
