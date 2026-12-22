@@ -1,13 +1,63 @@
 [
   {
+    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T18:59:35+00:00"
+  },
+  {
+    "title": "Budget deadlock broken but Stormont ministers seek more time",
+    "summary": "Talks have been taking place for months after Northern Ireland's power-sharing executive failed to agree a budget.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T18:39:22+00:00"
+  },
+  {
+    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T18:05:19+00:00"
+  },
+  {
     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:51:34+00:00"
+    "published_at": "2026-12-22T17:58:06+00:00"
+  },
+  {
+    "title": "Reform councillor charged over election papers",
+    "summary": "Ryan Coogan is charged with making a false statement in a nomination paper.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:44:27+00:00"
+  },
+  {
+    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:38:10+00:00"
   },
   {
     "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
@@ -17,17 +67,67 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:40:31+00:00"
+    "published_at": "2026-12-22T17:29:00+00:00"
   },
   {
-    "title": "Swinney condemns abuse of staff amid NHS Grampian crisis",
+    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:21:29+00:00"
+  },
+  {
+    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:18:30+00:00"
+  },
+  {
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T17:11:51+00:00"
+  },
+  {
+    "title": "Protests over council's asylum housing vote",
+    "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T16:59:29+00:00"
+  },
+  {
+    "title": "Swinney condemns abuse of staff over NHS Grampian crisis",
     "summary": "NHS Grampian has dominated headlines since a scathing report was released last month.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c9p881pyzmdgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:31:51+00:00"
+    "published_at": "2026-12-22T16:52:07+00:00"
+  },
+  {
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T16:41:08+00:00"
   },
   {
     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -48,36 +148,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T15:02:11+00:00"
-  },
-  {
-    "title": "Major Xbox outage stops some gamers from logging in and playing games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:01:38+00:00"
-  },
-  {
-    "title": "Burnham urges Stormont parties to agree multi-year budget",
-    "summary": "Talks have been taking place for months after Northern Ireland's power-sharing executive failed to agree a budget.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T14:57:39+00:00"
-  },
-  {
-    "title": "Reform councillor charged over election papers",
-    "summary": "Ryan Coogan is charged with making a false statement in a nomination paper.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T14:54:54+00:00"
   },
   {
     "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
@@ -160,16 +230,6 @@
     "published_at": "2026-12-22T12:47:13+00:00"
   },
   {
-    "title": "Protests over council's asylum housing vote",
-    "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:42:43+00:00"
-  },
-  {
     "title": "Actor 'giddy' at seeing himself in Adrian Mole",
     "summary": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
     "summary_type": "publisher_excerpt",
@@ -178,16 +238,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T12:42:37+00:00"
-  },
-  {
-    "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-    "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:42:34+00:00"
   },
   {
     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
@@ -228,16 +278,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c6jdd535lp9no?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T11:47:28+00:00"
-  },
-  {
-    "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T11:40:09+00:00"
   },
   {
     "title": "Banksy artwork covered by wooden box next to a portable toilet",
@@ -390,26 +430,6 @@
     "published_at": "2026-12-21T20:46:23+00:00"
   },
   {
-    "title": "Two polar bears killed in Iceland after rare sighting in country",
-    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T18:58:37+00:00"
-  },
-  {
-    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T17:59:27+00:00"
-  },
-  {
     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
     "summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
     "summary_type": "publisher_excerpt",
@@ -418,16 +438,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T17:38:19+00:00"
-  },
-  {
-    "title": "Greenland's PM says plan made in case he was seized by US",
-    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T16:47:35+00:00"
   },
   {
     "title": "China vows measures against US laws to restrict AI chip exports",
@@ -718,16 +728,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cj20q0ldy3wro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T08:49:42+00:00"
-  },
-  {
-    "title": "Chinese premiere of Dune: Part Three cancelled",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T03:56:01+00:00"
   },
   {
     "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
