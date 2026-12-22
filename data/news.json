@@ -1,5 +1,15 @@
 [
   {
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T21:32:03+00:00"
+  },
+  {
     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
     "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
     "summary_type": "publisher_excerpt",
@@ -7,7 +17,17 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T18:59:35+00:00"
+    "published_at": "2026-12-22T21:08:21+00:00"
+  },
+  {
+    "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+    "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T20:27:10+00:00"
   },
   {
     "title": "Budget deadlock broken but Stormont ministers seek more time",
@@ -17,7 +37,37 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T18:39:22+00:00"
+    "published_at": "2026-12-22T20:20:50+00:00"
+  },
+  {
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T20:13:34+00:00"
+  },
+  {
+    "title": "What we know about Ukraine's new ballistic missile",
+    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T20:04:03+00:00"
+  },
+  {
+    "title": "Aled Jones 'never thought' childhood hit would still be part of Christmas",
+    "summary": "The Walking in the Air singer said his career \"went nuts\" after his Top of the Pops debut in 1985.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T19:18:49+00:00"
   },
   {
     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
@@ -130,16 +180,6 @@
     "published_at": "2026-12-22T16:41:08+00:00"
   },
   {
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:18:27+00:00"
-  },
-  {
     "title": "Festive 1p supermarket veg sale causes farmer fury",
     "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
     "summary_type": "publisher_excerpt",
@@ -238,26 +278,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T12:42:37+00:00"
-  },
-  {
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-    "published_at": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "title": "As super El Niño peaks, impact will last through 2027",
-    "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-    "published_at": "2026-12-22T12:00:00+00:00"
   },
   {
     "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
@@ -490,16 +510,6 @@
     "published_at": "2026-12-21T12:58:47+00:00"
   },
   {
-    "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-    "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T12:31:25+00:00"
-  },
-  {
     "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
     "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
     "summary_type": "publisher_excerpt",
@@ -508,66 +518,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T12:15:31+00:00"
-  },
-  {
-    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-    "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-    "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-    "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "Famine projected in three areas of South Sudan by March",
-    "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-    "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-    "published_at": "2026-12-21T12:00:00+00:00"
-  },
-  {
-    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-    "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-    "published_at": "2026-12-21T12:00:00+00:00"
   },
   {
     "title": "Tina Daheley named as new BBC Breakfast host",
@@ -608,26 +558,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T09:18:33+00:00"
-  },
-  {
-    "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-    "summary": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T06:31:12+00:00"
-  },
-  {
-    "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
-    "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T06:24:40+00:00"
   },
   {
     "title": "Controversial park homes fee could be scrapped",
@@ -690,26 +620,6 @@
     "published_at": "2026-12-20T20:05:13+00:00"
   },
   {
-    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-    "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-    "published_at": "2026-12-20T12:00:00+00:00"
-  },
-  {
-    "title": "The courage to speak out and defend human rights",
-    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-    "published_at": "2026-12-20T12:00:00+00:00"
-  },
-  {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
     "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
     "summary_type": "publisher_excerpt",
@@ -760,16 +670,6 @@
     "published_at": "2026-12-19T23:05:29+00:00"
   },
   {
-    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
-    "published_at": "2026-12-19T12:00:00+00:00"
-  },
-  {
     "title": "Tech Now",
     "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +698,105 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T18:08:57+00:00"
+  },
+  {
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T16:25:48+00:00"
+  },
+  {
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T15:20:54+00:00"
+  },
+  {
+    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T12:20:42+00:00"
+  },
+  {
+    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:13:45+00:00"
+  },
+  {
+    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T07:06:04+00:00"
+  },
+  {
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T02:13:28+00:00"
+  },
+  {
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T00:01:55+00:00"
+  },
+  {
+    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-16T15:19:45+00:00"
+  },
+  {
+    "title": "Tech Life",
+    "summary": "A music streaming platform is banning fully AI-generated content.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-15T21:00:00+00:00"
+  },
+  {
+    "title": "Tech Now",
+    "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-12T01:00:00+00:00"
   }
 ]\n
