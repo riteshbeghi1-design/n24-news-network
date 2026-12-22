@@ -1,6 +1,26 @@
 [
   {
-    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T06:54:51+00:00"
+  },
+  {
+    "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+    "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T05:06:48+00:00"
+  },
+  {
+    "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -20,14 +40,14 @@
     "published_at": "2026-12-22T02:55:57+00:00"
   },
   {
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+    "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T01:35:15+00:00"
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T00:41:08+00:00"
   },
   {
     "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -230,6 +250,66 @@
     "published_at": "2026-12-21T12:15:31+00:00"
   },
   {
+    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+    "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+    "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Famine projected in three areas of South Sudan by March",
+    "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+    "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+    "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
     "title": "Tina Daheley named as new BBC Breakfast host",
     "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
     "summary_type": "publisher_excerpt",
@@ -400,6 +480,26 @@
     "published_at": "2026-12-20T20:05:13+00:00"
   },
   {
+    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+    "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+    "published_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
+    "title": "The courage to speak out and defend human rights",
+    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+    "published_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
     "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
     "summary_type": "publisher_excerpt",
@@ -488,6 +588,16 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T13:17:05+00:00"
+  },
+  {
+    "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+    "summary": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to the world of deepfakes, where even the evidence of our own eyes and ears can no longer be taken for granted.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169022",
+    "published_at": "2026-12-19T12:00:00+00:00"
   },
   {
     "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
@@ -590,16 +700,6 @@
     "published_at": "2026-12-18T16:03:19+00:00"
   },
   {
-    "title": "Tories regain Staffordshire seat from Reform UK",
-    "summary": "Winner Mark Sutton lost the Brewood seat to Chris Large in May 2025 after holding it for 12 years.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmvg2gdkpn0ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T15:27:44+00:00"
-  },
-  {
     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
     "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
     "summary_type": "publisher_excerpt",
@@ -620,6 +720,66 @@
     "published_at": "2026-12-18T12:20:42+00:00"
   },
   {
+    "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+    "summary": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far this winter.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+    "summary": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape the final phase of a mission that began in 1978.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+    "summary": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive, accountable and human-centred approaches to governing emerging technologies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+    "summary": "As he prepares to leave office, Secretary-General António Guterres urged Member States on Friday to sustain efforts to make the United Nations more effective, warning that the Organization cannot afford to let successive crises dictate its future.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+    "summary": "More children in Afghanistan will die as funding cuts force health centres to close, the UN Children’s Fund (UNICEF) warned on Friday, even after a record one million received treatment for acute malnutrition this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+    "summary": "From people fleeing war to those moving in search of work, migrants are facing increasingly restrictive policies and growing hostility around the world, the UN migration chief warned on Friday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+    "published_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
     "title": "Court challenge over call for further SNP finances probe",
     "summary": "Wings Over Scotland blogger Stuart Campbell argues that police should continue to pursue the original complaint that sparked Operation Branchform",
     "summary_type": "publisher_excerpt",
@@ -638,165 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-18T10:28:56+00:00"
-  },
-  {
-    "title": "Palace statement was 'reasonable', Burnham says",
-    "summary": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T08:37:28+00:00"
-  },
-  {
-    "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T08:12:12+00:00"
-  },
-  {
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-    "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:48:21+00:00"
-  },
-  {
-    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
-    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:13:45+00:00"
-  },
-  {
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:06:04+00:00"
-  },
-  {
-    "title": "Crypto thefts soar past $9bn to new high, researchers say",
-    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T02:13:28+00:00"
-  },
-  {
-    "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-    "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:42:47+00:00"
-  },
-  {
-    "title": "Amazon versus Walmart – the race for faster delivery",
-    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:02:50+00:00"
-  },
-  {
-    "title": "Why some cyclists run red lights - and what could stop them",
-    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:01:55+00:00"
-  },
-  {
-    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T23:22:33+00:00"
-  },
-  {
-    "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-    "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:43:37+00:00"
-  },
-  {
-    "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
-    "summary": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T18:04:21+00:00"
-  },
-  {
-    "title": "Scrapping Lords will ensure Scots are 'properly represented', UK government says",
-    "summary": "The Scottish secretary says Andy Burnham's 10-year plan puts Scotland \"at the heart\" of a renewed, more democratic UK but Scottish ministers are unimpressed.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmvg225pj4pzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T17:10:05+00:00"
-  },
-  {
-    "title": "PM promises free bus fares for some teens as part of 10-year plan",
-    "summary": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-17T12:33:40+00:00"
-  },
-  {
-    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T19:41:08+00:00"
-  },
-  {
-    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:19:45+00:00"
   }
 ]\n
