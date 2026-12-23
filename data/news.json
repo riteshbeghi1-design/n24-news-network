@@ -1,13 +1,53 @@
 [
   {
-    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+    "title": "Medals stolen from ex armed forces minister's home",
+    "summary": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:59:02+00:00"
+  },
+  {
+    "title": "Church denies backing Reform UK by allowing filming",
+    "summary": "The political party's first Christmas advert is filmed at Holy Trinity Church, Deanshanger.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:29:45+00:00"
+  },
+  {
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T13:01:38+00:00"
+    "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:26:37+00:00"
+  },
+  {
+    "title": "Pet owners given more information on vet costs as reforms kick in",
+    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:14:00+00:00"
+  },
+  {
+    "title": "Iran detention arbitrary, Foreign Office says",
+    "summary": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm2kkdl04202o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T13:54:28+00:00"
   },
   {
     "title": "Mother of Henry Nowak's killer refused major deportation appeal",
@@ -17,17 +57,17 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T13:00:23+00:00"
+    "published_at": "2026-12-23T13:38:37+00:00"
   },
   {
-    "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-    "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:36:17+00:00"
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T13:37:26+00:00"
   },
   {
     "title": "Farage to receive state-funded armed security after increase in threats",
@@ -37,15 +77,35 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:35:17+00:00"
+    "published_at": "2026-12-23T13:33:31+00:00"
   },
   {
-    "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T13:25:05+00:00"
+  },
+  {
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T12:36:17+00:00"
+  },
+  {
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
     "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T12:30:29+00:00"
   },
@@ -70,16 +130,6 @@
     "published_at": "2026-12-23T11:09:01+00:00"
   },
   {
-    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T10:59:03+00:00"
-  },
-  {
     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
     "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
     "summary_type": "publisher_excerpt",
@@ -88,16 +138,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T10:54:54+00:00"
-  },
-  {
-    "title": "Pet owners given more information on vet costs as reforms kick in",
-    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T10:39:00+00:00"
   },
   {
     "title": "Travis Scott teases GTA 6 music video with Lucia actress",
@@ -230,7 +270,7 @@
     "published_at": "2026-12-23T02:35:21+00:00"
   },
   {
-    "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
     "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -268,16 +308,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T00:01:37+00:00"
-  },
-  {
-    "title": "Inside Trump's $25m deal to buy American Red Cross building",
-    "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T23:17:10+00:00"
   },
   {
     "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
@@ -350,26 +380,6 @@
     "published_at": "2026-12-22T20:04:03+00:00"
   },
   {
-    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T18:05:19+00:00"
-  },
-  {
-    "title": "Reform councillor charged over election papers",
-    "summary": "Ryan Coogan is charged with making a false statement in a nomination paper.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmzxxd73e77vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T17:44:27+00:00"
-  },
-  {
     "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
     "summary": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
     "summary_type": "publisher_excerpt",
@@ -408,16 +418,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T17:11:51+00:00"
-  },
-  {
-    "title": "Protests over council's asylum housing vote",
-    "summary": "Councillors in West Northamptonshire vote to demand no more asylum seekers in rented houses.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5yy32d6xe9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T16:59:29+00:00"
   },
   {
     "title": "Swinney condemns abuse of staff over NHS Grampian crisis",
@@ -520,16 +520,6 @@
     "published_at": "2026-12-22T11:56:42+00:00"
   },
   {
-    "title": "Second Reform UK councillor suspended by party",
-    "summary": "No reason is given for the suspension from the party of Jaden Lister, who represents Swaffham.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6jdd535lp9no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T11:47:28+00:00"
-  },
-  {
     "title": "Banksy artwork covered by wooden box next to a portable toilet",
     "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
     "summary_type": "publisher_excerpt",
@@ -588,16 +578,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T07:46:08+00:00"
-  },
-  {
-    "title": "Inside the fight to stop Ebola spreading in DR Congo",
-    "summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T07:35:32+00:00"
   },
   {
     "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
@@ -774,8 +754,8 @@
     "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "Technology",
+    "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T00:40:33+00:00"
   },
@@ -798,5 +778,25 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-19T01:00:00+00:00"
+  },
+  {
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T18:08:57+00:00"
+  },
+  {
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-18T16:25:48+00:00"
   }
 ]\n
