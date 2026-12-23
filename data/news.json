@@ -1,5 +1,55 @@
 [
   {
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T01:08:35+00:00"
+  },
+  {
+    "title": "Why TV prices are beating inflation",
+    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T00:01:37+00:00"
+  },
+  {
+    "title": "Tech Life",
+    "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T22:30:00+00:00"
+  },
+  {
+    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T22:17:03+00:00"
+  },
+  {
+    "title": "Stormont budget breakthrough 'gives us immediate stability'",
+    "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-22T22:16:36+00:00"
+  },
+  {
     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
     "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
     "summary_type": "publisher_excerpt",
@@ -10,16 +60,6 @@
     "published_at": "2026-12-22T21:32:03+00:00"
   },
   {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T21:08:21+00:00"
-  },
-  {
     "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
     "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
     "summary_type": "publisher_excerpt",
@@ -28,16 +68,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T20:27:10+00:00"
-  },
-  {
-    "title": "Budget deadlock broken but Stormont ministers seek more time",
-    "summary": "Talks have been taking place for months after Northern Ireland's power-sharing executive failed to agree a budget.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T20:20:50+00:00"
   },
   {
     "title": "SpaceX makes historic double catch of Starship rocket",
@@ -210,16 +240,6 @@
     "published_at": "2026-12-22T14:38:28+00:00"
   },
   {
-    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T14:07:48+00:00"
-  },
-  {
     "title": "Burnham calls Welsh government's 10-year plan criticism 'unfair'",
     "summary": "First Minister Rhun ap Iorwerth has said his government was not consulted before the plan's launch.",
     "summary_type": "publisher_excerpt",
@@ -278,6 +298,56 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T12:42:37+00:00"
+  },
+  {
+    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+    "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+    "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+    "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "As super El Niño peaks, impact will last through 2027",
+    "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+    "published_at": "2026-12-22T12:00:00+00:00"
   },
   {
     "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
@@ -520,6 +590,66 @@
     "published_at": "2026-12-21T12:15:31+00:00"
   },
   {
+    "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+    "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+    "summary": "The UN Security Council has adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General, as the process to select a successor to António Guterres continues.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+    "summary": "The risk of a security vacuum in Lebanon once UN peacekeepers withdraw “is real”, the UN’s peacekeeping chief said on Monday, with the mandate of the UN Interim Force in Lebanon (UNIFIL) due to run out at the end of this month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Famine projected in three areas of South Sudan by March",
+    "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+    "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
+    "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+    "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
+    "published_at": "2026-12-21T12:00:00+00:00"
+  },
+  {
     "title": "Tina Daheley named as new BBC Breakfast host",
     "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
     "summary_type": "publisher_excerpt",
@@ -620,6 +750,26 @@
     "published_at": "2026-12-20T20:05:13+00:00"
   },
   {
+    "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+    "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
+    "published_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
+    "title": "The courage to speak out and defend human rights",
+    "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+    "published_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
     "title": "Iran bans sale of GTA 6 over violence and nudity",
     "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
     "summary_type": "publisher_excerpt",
@@ -648,155 +798,5 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-20T00:51:47+00:00"
-  },
-  {
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:40:33+00:00"
-  },
-  {
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T23:05:29+00:00"
-  },
-  {
-    "title": "Tech Now",
-    "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T01:00:00+00:00"
-  },
-  {
-    "title": "Fresh talks on future of Chagos Islands set for new year",
-    "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T19:50:41+00:00"
-  },
-  {
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T18:08:57+00:00"
-  },
-  {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T16:25:48+00:00"
-  },
-  {
-    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-    "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T15:20:54+00:00"
-  },
-  {
-    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T12:20:42+00:00"
-  },
-  {
-    "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
-    "summary": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:13:45+00:00"
-  },
-  {
-    "title": "Anthropic unveils hundreds of potential biological AI discoveries",
-    "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T07:06:04+00:00"
-  },
-  {
-    "title": "Crypto thefts soar past $9bn to new high, researchers say",
-    "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T02:13:28+00:00"
-  },
-  {
-    "title": "Why some cyclists run red lights - and what could stop them",
-    "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T00:01:55+00:00"
-  },
-  {
-    "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
-    "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-16T15:19:45+00:00"
-  },
-  {
-    "title": "Tech Life",
-    "summary": "A music streaming platform is banning fully AI-generated content.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T21:00:00+00:00"
-  },
-  {
-    "title": "Tech Now",
-    "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-12T01:00:00+00:00"
   }
 ]\n
