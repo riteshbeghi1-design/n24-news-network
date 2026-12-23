@@ -1,13 +1,113 @@
 [
   {
-    "title": "Medals stolen from ex armed forces minister's home",
-    "summary": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+    "title": "Translator used local dialects in Welsh-dubbed Star Wars",
+    "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T19:01:26+00:00"
+  },
+  {
+    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T18:43:15+00:00"
+  },
+  {
+    "title": "Five of Clint Eastwood's essential films and how to watch them",
+    "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T17:53:00+00:00"
+  },
+  {
+    "title": "Medals stolen from ex armed forces minister",
+    "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T15:59:02+00:00"
+    "published_at": "2026-12-23T17:41:21+00:00"
+  },
+  {
+    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:56:28+00:00"
+  },
+  {
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:54:36+00:00"
+  },
+  {
+    "title": "Farage to receive state-funded armed security after increase in threats",
+    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:53:24+00:00"
+  },
+  {
+    "title": "Charli XCX denies 'hurtful' claims she ripped off another artist",
+    "summary": "Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2wezz1po?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:36:54+00:00"
+  },
+  {
+    "title": "Burnham says government did not buckle in Stormont budget negotiations",
+    "summary": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:34:01+00:00"
+  },
+  {
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:02:19+00:00"
+  },
+  {
+    "title": "£125m fund to reopen empty shops and buildings",
+    "summary": "Sixty English councils will be given government cash to reuse empty high street buildings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:51:18+00:00"
   },
   {
     "title": "Church denies backing Reform UK by allowing filming",
@@ -40,6 +140,16 @@
     "published_at": "2026-12-23T15:14:00+00:00"
   },
   {
+    "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T14:08:12+00:00"
+  },
+  {
     "title": "Iran detention arbitrary, Foreign Office says",
     "summary": "Lindsay and Craig Foreman, from East Sussex, were detained in Iran in January 2025.",
     "summary_type": "publisher_excerpt",
@@ -60,36 +170,6 @@
     "published_at": "2026-12-23T13:38:37+00:00"
   },
   {
-    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T13:37:26+00:00"
-  },
-  {
-    "title": "Farage to receive state-funded armed security after increase in threats",
-    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T13:33:31+00:00"
-  },
-  {
-    "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T13:25:05+00:00"
-  },
-  {
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
     "summary_type": "publisher_excerpt",
@@ -100,24 +180,44 @@
     "published_at": "2026-12-23T12:36:17+00:00"
   },
   {
-    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+    "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:30:29+00:00"
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+    "published_at": "2026-12-23T12:00:00+00:00"
   },
   {
-    "title": "Stormont must raise extra £175m as part of budget deal",
-    "summary": "The money is expected to come from rises in rates and increased fees and charges for some services.",
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:04:17+00:00"
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+    "published_at": "2026-12-23T12:00:00+00:00"
   },
   {
     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -340,16 +440,6 @@
     "published_at": "2026-12-22T22:17:03+00:00"
   },
   {
-    "title": "Stormont budget breakthrough 'gives us immediate stability'",
-    "summary": "Prime Minister Andy Burnham has thanked Stormont ministers for \"working constructively\" with him to \"find a way through a difficult situation\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T22:16:36+00:00"
-  },
-  {
     "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
     "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
     "summary_type": "publisher_excerpt",
@@ -408,16 +498,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T17:18:30+00:00"
-  },
-  {
-    "title": "Houthis and Yemen government trade blame after strike kills 17",
-    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T17:11:51+00:00"
   },
   {
     "title": "Swinney condemns abuse of staff over NHS Grampian crisis",
@@ -500,14 +580,54 @@
     "published_at": "2026-12-22T12:51:13+00:00"
   },
   {
-    "title": "Iran blames US for deadly drone strike in Iraq",
-    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+    "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T12:47:13+00:00"
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+    "summary": "Catherine Pollard, a veteran UN official with decades of experience in the Organization, has been recommended by the UN Security Council to serve as caretaker Secretary-General, a position that would make her the first woman to lead the United Nations if appointed by the General Assembly.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+    "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "As super El Niño peaks, impact will last through 2027",
+    "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+    "published_at": "2026-12-22T12:00:00+00:00"
   },
   {
     "title": "Roblox sued for 'empty promises' over child safety",
@@ -678,125 +798,5 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T12:15:31+00:00"
-  },
-  {
-    "title": "Tina Daheley named as new BBC Breakfast host",
-    "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T11:00:09+00:00"
-  },
-  {
-    "title": "South East Water shareholders exploring possible sale",
-    "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T10:50:14+00:00"
-  },
-  {
-    "title": "Controversial park homes fee could be scrapped",
-    "summary": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T05:59:06+00:00"
-  },
-  {
-    "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-    "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T04:50:40+00:00"
-  },
-  {
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T00:43:14+00:00"
-  },
-  {
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T20:05:13+00:00"
-  },
-  {
-    "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
-    "summary": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:51:47+00:00"
-  },
-  {
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:40:33+00:00"
-  },
-  {
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T23:05:29+00:00"
-  },
-  {
-    "title": "Tech Now",
-    "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T01:00:00+00:00"
-  },
-  {
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T18:08:57+00:00"
-  },
-  {
-    "title": "We have never seen this many cyber-attacks. This is why they're happening",
-    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T16:25:48+00:00"
   }
 ]\n
