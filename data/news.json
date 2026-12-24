@@ -1,5 +1,15 @@
 [
   {
+    "title": "Drone restrictions introduced at over 150 UK defence sites",
+    "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T09:11:03+00:00"
+  },
+  {
     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
     "summary_type": "publisher_excerpt",
@@ -7,7 +17,7 @@
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T07:09:37+00:00"
+    "published_at": "2026-12-24T08:44:03+00:00"
   },
   {
     "title": "How a small audio drama studio is landing big names",
@@ -71,7 +81,7 @@
   },
   {
     "title": "Peru landslide death toll jumps as rescue efforts continue",
-    "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
@@ -308,6 +318,66 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T12:36:17+00:00"
+  },
+  {
+    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+    "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+    "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+    "published_at": "2026-12-23T12:00:00+00:00"
   },
   {
     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
@@ -600,6 +670,66 @@
     "published_at": "2026-12-22T12:51:13+00:00"
   },
   {
+    "title": "UN80: What’s changed, what’s next and why UN reform matters",
+    "summary": "As the UN80 Initiative reaches the end of its initial phase, Under-Secretary-General for Policy Guy Ryder reflects on efforts to make the UN more efficient, improve cooperation across the system and lay the groundwork for future reform.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169052",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+    "summary": "The UN and its partners reached 95 million people with life-saving support in 2026 despite deep cuts to aid – proof, UN relief chief Tom Fletcher said on Tuesday, that coordination, local partners and pooled funds deliver, even against immense odds.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+    "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+    "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "As super El Niño peaks, impact will last through 2027",
+    "summary": "As 2026 comes to an end, the super El Niño phenomenon is approaching its peak before gradually weakening, the World Meteorological Organization (WMO) announced on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+    "published_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
     "title": "Roblox sued for 'empty promises' over child safety",
     "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
     "summary_type": "publisher_excerpt",
@@ -668,135 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T03:30:59+00:00"
-  },
-  {
-    "title": "US passes bill to ban prediction market bets on death and war",
-    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T02:55:57+00:00"
-  },
-  {
-    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T00:01:13+00:00"
-  },
-  {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T22:46:57+00:00"
-  },
-  {
-    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T20:46:23+00:00"
-  },
-  {
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T15:54:41+00:00"
-  },
-  {
-    "title": "PM vows to take action after anonymous briefings against the King",
-    "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T12:58:47+00:00"
-  },
-  {
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T00:43:14+00:00"
-  },
-  {
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T20:05:13+00:00"
-  },
-  {
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-20T00:40:33+00:00"
-  },
-  {
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T23:05:29+00:00"
-  },
-  {
-    "title": "Tech Now",
-    "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-19T01:00:00+00:00"
-  },
-  {
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-18T18:08:57+00:00"
-  },
-  {
-    "title": "Tech Life",
-    "summary": "A music streaming platform is banning fully AI-generated content.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-15T21:00:00+00:00"
   }
 ]\n
