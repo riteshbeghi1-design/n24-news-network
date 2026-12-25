@@ -1,5 +1,35 @@
 [
   {
+    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+    "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T15:19:36+00:00"
+  },
+  {
+    "title": "China warns of global economic chaos over US chip law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T14:01:20+00:00"
+  },
+  {
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T13:26:26+00:00"
+  },
+  {
     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
     "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
     "summary_type": "publisher_excerpt",
@@ -10,24 +40,14 @@
     "published_at": "2026-12-25T13:03:48+00:00"
   },
   {
-    "title": "China threatens reprisals as Trump says he'll sign chip controls law",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T12:50:42+00:00"
-  },
-  {
-    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "title": "Yemen: Women forced into roadside births amid funding cuts",
+    "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T01:21:15+00:00"
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+    "published_at": "2026-12-25T12:00:00+00:00"
   },
   {
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -48,6 +68,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T23:45:25+00:00"
+  },
+  {
+    "title": "DR Congo floods kill at least 115 in Kinshasa",
+    "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T23:14:26+00:00"
   },
   {
     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -198,16 +228,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T13:34:28+00:00"
-  },
-  {
-    "title": "Peru landslide death toll jumps as rescue efforts continue",
-    "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T13:07:54+00:00"
   },
   {
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -420,16 +440,6 @@
     "published_at": "2026-12-23T20:17:22+00:00"
   },
   {
-    "title": "Translator used local dialects in Welsh-dubbed Star Wars",
-    "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T19:01:26+00:00"
-  },
-  {
     "title": "Five of Clint Eastwood's essential films and how to watch them",
     "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
     "summary_type": "publisher_excerpt",
@@ -544,8 +554,8 @@
     "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T12:36:17+00:00"
   },
@@ -787,16 +797,6 @@
     "category": "World",
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-    "published_at": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "title": "Catherine Pollard: A career behind the scenes at the United Nations",
-    "summary": "Catherine Pollard, a veteran official with nearly four decades of experience inside the United Nations, has made history by becoming the first woman to lead the Organization.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
     "published_at": "2026-12-22T12:00:00+00:00"
   }
 ]\n
