@@ -1,13 +1,23 @@
 [
   {
-    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T09:57:25+00:00"
+    "published_at": "2026-12-25T13:03:48+00:00"
+  },
+  {
+    "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-25T12:50:42+00:00"
   },
   {
     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
@@ -787,16 +797,6 @@
     "category": "World",
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169057",
-    "published_at": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-    "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
     "published_at": "2026-12-22T12:00:00+00:00"
   }
 ]\n
