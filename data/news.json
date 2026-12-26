@@ -1,5 +1,35 @@
 [
   {
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T21:38:10+00:00"
+  },
+  {
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T20:45:16+00:00"
+  },
+  {
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T19:03:59+00:00"
+  },
+  {
     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
     "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
     "summary_type": "publisher_excerpt",
@@ -8,16 +38,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T18:27:47+00:00"
-  },
-  {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T18:18:43+00:00"
   },
   {
     "title": "Boxing Day sales footfall down 11% year on year",
@@ -300,16 +320,6 @@
     "published_at": "2026-12-24T21:31:04+00:00"
   },
   {
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T20:54:43+00:00"
-  },
-  {
     "title": "Demand for cash jumps in Canada after cyber-attack warning",
     "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
     "summary_type": "publisher_excerpt",
@@ -324,8 +334,8 @@
     "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T16:40:54+00:00"
   },
@@ -788,15 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T00:01:37+00:00"
-  },
-  {
-    "title": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
-    "summary": "It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T00:00:00+00:00"
   }
 ]\n
