@@ -1,5 +1,35 @@
 [
   {
+    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T05:23:39+00:00"
+  },
+  {
+    "title": "Japan's defence minister admits communication failures in soldier's death",
+    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T05:10:00+00:00"
+  },
+  {
+    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T04:59:12+00:00"
+  },
+  {
     "title": "Rescuers search for survivors after deadly Ecuador landslides",
     "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
     "summary_type": "publisher_excerpt",
@@ -18,16 +48,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T02:46:24+00:00"
-  },
-  {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T02:03:46+00:00"
   },
   {
     "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -84,8 +104,8 @@
     "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T17:42:42+00:00"
   },
@@ -130,6 +150,26 @@
     "published_at": "2026-12-25T14:01:20+00:00"
   },
   {
+    "title": "Christmas in Gaza: Wishes of peace and justice for all",
+    "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+    "published_at": "2026-12-25T12:00:00+00:00"
+  },
+  {
+    "title": "Yemen: Women forced into roadside births amid funding cuts",
+    "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+    "published_at": "2026-12-25T12:00:00+00:00"
+  },
+  {
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
     "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
     "summary_type": "publisher_excerpt",
@@ -138,16 +178,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T00:22:28+00:00"
-  },
-  {
-    "title": "Australian mainland set for first white Christmas in 20 years",
-    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T23:45:25+00:00"
   },
   {
     "title": "DR Congo floods kill at least 115 in Kinshasa",
@@ -204,8 +234,8 @@
     "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T19:16:27+00:00"
   },
@@ -218,16 +248,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T17:33:06+00:00"
-  },
-  {
-    "title": "Belgium's king uses Christmas message to call for end to political crisis",
-    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T16:58:08+00:00"
   },
   {
     "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -318,6 +338,56 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T12:32:28+00:00"
+  },
+  {
+    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+    "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+    "published_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+    "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+    "published_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+    "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+    "published_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+    "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+    "published_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "title": "UN urges ratification of cybercrime treaty as threat grows",
+    "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+    "published_at": "2026-12-24T12:00:00+00:00"
   },
   {
     "title": "'I feel like an alien' says Zoella as she returns to YouTube",
@@ -560,6 +630,66 @@
     "published_at": "2026-12-23T12:36:17+00:00"
   },
   {
+    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+    "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+    "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+    "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+    "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+    "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
+    "published_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
     "title": "Why new US chip controls will be all but impossible to enforce",
     "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
     "summary_type": "publisher_excerpt",
@@ -668,135 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T17:29:00+00:00"
-  },
-  {
-    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T17:21:29+00:00"
-  },
-  {
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T15:02:11+00:00"
-  },
-  {
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T14:38:28+00:00"
-  },
-  {
-    "title": "Roblox sued for 'empty promises' over child safety",
-    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T11:56:42+00:00"
-  },
-  {
-    "title": "PM says smartphones for young children like giving them cigarettes",
-    "summary": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T11:33:04+00:00"
-  },
-  {
-    "title": "UK government borrows less than expected in November",
-    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T10:32:49+00:00"
-  },
-  {
-    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T10:12:07+00:00"
-  },
-  {
-    "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
-    "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T08:59:04+00:00"
-  },
-  {
-    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-    "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T07:28:17+00:00"
-  },
-  {
-    "title": "US passes bill to ban prediction market bets on death and war",
-    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T02:55:57+00:00"
-  },
-  {
-    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-22T00:01:13+00:00"
-  },
-  {
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T22:46:57+00:00"
-  },
-  {
-    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-21T20:46:23+00:00"
   }
 ]\n
