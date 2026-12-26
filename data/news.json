@@ -1,5 +1,15 @@
 [
   {
+    "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+    "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T12:10:29+00:00"
+  },
+  {
     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
     "summary_type": "publisher_excerpt",
@@ -30,17 +40,7 @@
     "published_at": "2026-12-26T07:05:51+00:00"
   },
   {
-    "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-    "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T05:23:39+00:00"
-  },
-  {
-    "title": "Japan's defence minister admits communication failures over soldier's death",
+    "title": "Japan's defence minister admits failures over soldier's death",
     "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
@@ -84,8 +84,8 @@
     "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T21:01:04+00:00"
   },
@@ -218,16 +218,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T19:16:27+00:00"
-  },
-  {
-    "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T17:33:06+00:00"
   },
   {
     "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -646,7 +636,7 @@
     "ai_assisted": false,
     "category": "Technology",
     "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-22T22:30:00+00:00"
   },
   {
@@ -798,5 +788,15 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-21T20:46:23+00:00"
+  },
+  {
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-21T15:54:41+00:00"
   }
 ]\n
