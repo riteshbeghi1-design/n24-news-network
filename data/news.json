@@ -1,5 +1,35 @@
 [
   {
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T06:48:17+00:00"
+  },
+  {
+    "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+    "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T05:20:03+00:00"
+  },
+  {
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T02:07:06+00:00"
+  },
+  {
     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
     "summary_type": "publisher_excerpt",
@@ -8,16 +38,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T00:40:13+00:00"
-  },
-  {
-    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T00:38:41+00:00"
   },
   {
     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -250,16 +270,6 @@
     "published_at": "2026-12-25T17:42:42+00:00"
   },
   {
-    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T16:09:00+00:00"
-  },
-  {
     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
     "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
     "summary_type": "publisher_excerpt",
@@ -274,8 +284,8 @@
     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T14:01:20+00:00"
   },
@@ -788,15 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T03:03:02+00:00"
-  },
-  {
-    "title": "Why TV prices are beating inflation",
-    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T00:01:37+00:00"
   }
 ]\n
