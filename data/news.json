@@ -1,5 +1,35 @@
 [
   {
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T03:37:58+00:00"
+  },
+  {
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T03:10:33+00:00"
+  },
+  {
+    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T01:13:42+00:00"
+  },
+  {
     "title": "Indian courts have more than 50 million pending cases - can AI help?",
     "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
     "summary_type": "publisher_excerpt",
@@ -10,12 +40,22 @@
     "published_at": "2026-12-28T00:20:31+00:00"
   },
   {
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T23:05:52+00:00"
+  },
+  {
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
+    "category": "World",
+    "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T22:57:46+00:00"
   },
@@ -34,20 +74,10 @@
     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T21:55:31+00:00"
-  },
-  {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T21:08:48+00:00"
   },
   {
     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -280,16 +310,6 @@
     "published_at": "2026-12-26T23:06:43+00:00"
   },
   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T20:45:16+00:00"
-  },
-  {
     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
     "summary_type": "publisher_excerpt",
@@ -310,16 +330,6 @@
     "published_at": "2026-12-26T18:08:04+00:00"
   },
   {
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T16:48:08+00:00"
-  },
-  {
     "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
     "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
     "summary_type": "publisher_excerpt",
@@ -338,16 +348,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T16:14:23+00:00"
-  },
-  {
-    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T15:19:58+00:00"
   },
   {
     "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
