@@ -1,5 +1,25 @@
 [
   {
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T07:07:03+00:00"
+  },
+  {
+    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T04:29:56+00:00"
+  },
+  {
     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
     "summary_type": "publisher_excerpt",
@@ -30,6 +50,16 @@
     "published_at": "2026-12-28T01:13:42+00:00"
   },
   {
+    "title": "You don't need a receipt - your rights to return Christmas presents",
+    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T00:45:30+00:00"
+  },
+  {
     "title": "Indian courts have more than 50 million pending cases - can AI help?",
     "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
     "summary_type": "publisher_excerpt",
@@ -48,16 +78,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T23:05:52+00:00"
-  },
-  {
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T22:57:46+00:00"
   },
   {
     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -310,14 +330,14 @@
     "published_at": "2026-12-26T23:06:43+00:00"
   },
   {
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "title": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T19:03:59+00:00"
+    "source_url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T23:05:52+00:00"
   },
   {
     "title": "Boxing Day sales footfall down 11% year on year",
@@ -338,16 +358,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T16:34:51+00:00"
-  },
-  {
-    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-    "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T16:14:23+00:00"
   },
   {
     "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
@@ -398,6 +408,16 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T07:27:51+00:00"
+  },
+  {
+    "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-26T02:46:24+00:00"
   },
   {
     "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -778,25 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T13:38:37+00:00"
-  },
-  {
-    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:36:17+00:00"
-  },
-  {
-    "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-    "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "published_at": "2026-12-23T12:00:00+00:00"
   }
 ]\n
