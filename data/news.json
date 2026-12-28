@@ -1,5 +1,45 @@
 [
   {
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T00:20:31+00:00"
+  },
+  {
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T22:57:46+00:00"
+  },
+  {
+    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T22:37:54+00:00"
+  },
+  {
+    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T21:55:31+00:00"
+  },
+  {
     "title": "Serbia's student-led movement declares victory in presidential election",
     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
     "summary_type": "publisher_excerpt",
@@ -38,16 +78,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T18:22:24+00:00"
-  },
-  {
-    "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T18:18:37+00:00"
   },
   {
     "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
@@ -100,16 +130,6 @@
     "published_at": "2026-12-27T15:45:04+00:00"
   },
   {
-    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T15:37:15+00:00"
-  },
-  {
     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
     "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
     "summary_type": "publisher_excerpt",
@@ -128,6 +148,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T12:01:12+00:00"
+  },
+  {
+    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+    "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+    "published_at": "2026-12-27T12:00:00+00:00"
   },
   {
     "title": "Escalating violence forces thousands to flee in Sudan",
@@ -767,36 +797,6 @@
     "category": "World",
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-    "published_at": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-    "summary": "Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-    "published_at": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-    "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-    "published_at": "2026-12-23T12:00:00+00:00"
-  },
-  {
-    "title": "Iran: Repression intensifies a year after protest crackdown",
-    "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169062",
     "published_at": "2026-12-23T12:00:00+00:00"
   }
 ]\n
