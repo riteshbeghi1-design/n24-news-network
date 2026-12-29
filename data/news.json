@@ -1,5 +1,75 @@
 [
   {
+    "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+    "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T12:51:37+00:00"
+  },
+  {
+    "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+    "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+    "published_at": "2026-12-29T12:00:00+00:00"
+  },
+  {
+    "title": "Discounter retailer Poundstretcher on brink of administration",
+    "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T11:59:19+00:00"
+  },
+  {
+    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T11:27:13+00:00"
+  },
+  {
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T11:22:35+00:00"
+  },
+  {
+    "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+    "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T11:19:52+00:00"
+  },
+  {
+    "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+    "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T11:00:35+00:00"
+  },
+  {
     "title": "How life changed for the people behind some of 2026's biggest online trends",
     "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments.",
     "summary_type": "publisher_excerpt",
@@ -50,16 +120,6 @@
     "published_at": "2026-12-29T05:48:49+00:00"
   },
   {
-    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T05:11:42+00:00"
-  },
-  {
     "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
     "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
     "summary_type": "publisher_excerpt",
@@ -78,16 +138,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T03:11:34+00:00"
-  },
-  {
-    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T02:49:28+00:00"
   },
   {
     "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -130,16 +180,6 @@
     "published_at": "2026-12-29T00:02:30+00:00"
   },
   {
-    "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
-    "summary": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T21:49:34+00:00"
-  },
-  {
     "title": "Putin admits Russian cruise missile entered Finnish airspace",
     "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
     "summary_type": "publisher_excerpt",
@@ -151,7 +191,7 @@
   },
   {
     "title": "Sir Tony Robinson to join EastEnders for special appearance",
-    "summary": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+    "summary": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Entertainment",
@@ -370,16 +410,6 @@
     "published_at": "2026-12-27T18:22:24+00:00"
   },
   {
-    "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
-    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T18:01:34+00:00"
-  },
-  {
     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "summary_type": "publisher_excerpt",
@@ -590,36 +620,6 @@
     "published_at": "2026-12-26T00:15:05+00:00"
   },
   {
-    "title": "Bruce Willis' wife calls for US dementia registry",
-    "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T21:01:04+00:00"
-  },
-  {
-    "title": "Strictly Come Dancing crowns its Christmas champions",
-    "summary": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T18:38:38+00:00"
-  },
-  {
-    "title": "Harry Potter fans and critics give their verdicts on new TV show",
-    "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-25T17:42:42+00:00"
-  },
-  {
     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
     "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
     "summary_type": "publisher_excerpt",
@@ -658,16 +658,6 @@
     "source": "UN News",
     "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
     "published_at": "2026-12-25T12:00:00+00:00"
-  },
-  {
-    "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
-    "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T21:31:04+00:00"
   },
   {
     "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -798,5 +788,15 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T10:01:04+00:00"
+  },
+  {
+    "title": "Drone restrictions introduced at over 150 UK defence sites",
+    "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T09:11:03+00:00"
   }
 ]\n
