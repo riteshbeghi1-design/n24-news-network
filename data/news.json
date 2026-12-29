@@ -7,27 +7,37 @@
     "category": "Politics",
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T12:51:37+00:00"
+    "published_at": "2026-12-29T15:51:58+00:00"
   },
   {
-    "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
-    "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-    "published_at": "2026-12-29T12:00:00+00:00"
-  },
-  {
-    "title": "Discounter retailer Poundstretcher on brink of administration",
+    "title": "Discount retailer Poundstretcher on brink of administration",
     "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Business",
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T11:59:19+00:00"
+    "published_at": "2026-12-29T15:27:43+00:00"
+  },
+  {
+    "title": "One dead and five injured after California Sikh temple shooting",
+    "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T14:27:41+00:00"
+  },
+  {
+    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T13:52:30+00:00"
   },
   {
     "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
@@ -78,16 +88,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T09:13:35+00:00"
-  },
-  {
-    "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T09:13:04+00:00"
   },
   {
     "title": "Stories of Shakespeare theatre donors uncovered",
@@ -200,6 +200,16 @@
     "published_at": "2026-12-28T20:00:02+00:00"
   },
   {
+    "title": "How we got here: 7 moments that explain US-Cuba relations",
+    "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-28T19:52:02+00:00"
+  },
+  {
     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
     "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
     "summary_type": "publisher_excerpt",
@@ -218,76 +228,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-28T14:47:15+00:00"
-  },
-  {
-    "title": "Why has the US launched an attack on Cuba?",
-    "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T14:19:07+00:00"
-  },
-  {
-    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-    "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-28T12:07:00+00:00"
-  },
-  {
-    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-    "published_at": "2026-12-28T12:00:00+00:00"
-  },
-  {
-    "title": "US military attack on Cuba violates international law says UN chief",
-    "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-    "published_at": "2026-12-28T12:00:00+00:00"
-  },
-  {
-    "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-    "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-    "published_at": "2026-12-28T12:00:00+00:00"
-  },
-  {
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
-    "published_at": "2026-12-28T12:00:00+00:00"
-  },
-  {
-    "title": "12 reasons to be optimistic about global health in 2027",
-    "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
-    "published_at": "2026-12-28T12:00:00+00:00"
   },
   {
     "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -450,36 +390,6 @@
     "published_at": "2026-12-27T13:34:38+00:00"
   },
   {
-    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-    "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
-    "published_at": "2026-12-27T12:00:00+00:00"
-  },
-  {
-    "title": "Escalating violence forces thousands to flee in Sudan",
-    "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
-    "published_at": "2026-12-27T12:00:00+00:00"
-  },
-  {
-    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-    "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
-    "published_at": "2026-12-27T12:00:00+00:00"
-  },
-  {
     "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
     "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
     "summary_type": "publisher_excerpt",
@@ -560,16 +470,6 @@
     "published_at": "2026-12-26T16:34:51+00:00"
   },
   {
-    "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-    "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-    "published_at": "2026-12-26T12:00:00+00:00"
-  },
-  {
     "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
     "summary": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
     "summary_type": "publisher_excerpt",
@@ -638,26 +538,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T14:01:20+00:00"
-  },
-  {
-    "title": "Christmas in Gaza: Wishes of peace and justice for all",
-    "summary": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
-    "published_at": "2026-12-25T12:00:00+00:00"
-  },
-  {
-    "title": "Yemen: Women forced into roadside births amid funding cuts",
-    "summary": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
-    "published_at": "2026-12-25T12:00:00+00:00"
   },
   {
     "title": "Demand for cash jumps in Canada after cyber-attack warning",
@@ -730,56 +610,6 @@
     "published_at": "2026-12-24T12:32:28+00:00"
   },
   {
-    "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-    "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-    "published_at": "2026-12-24T12:00:00+00:00"
-  },
-  {
-    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-    "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-    "published_at": "2026-12-24T12:00:00+00:00"
-  },
-  {
-    "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-    "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-    "published_at": "2026-12-24T12:00:00+00:00"
-  },
-  {
-    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-    "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-    "published_at": "2026-12-24T12:00:00+00:00"
-  },
-  {
-    "title": "UN urges ratification of cybercrime treaty as threat grows",
-    "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-    "published_at": "2026-12-24T12:00:00+00:00"
-  },
-  {
     "title": "Chris Mason: How a chart about disposable income helps explain politics now",
     "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +628,175 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T09:11:03+00:00"
+  },
+  {
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T03:20:17+00:00"
+  },
+  {
+    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T03:00:39+00:00"
+  },
+  {
+    "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+    "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T01:50:32+00:00"
+  },
+  {
+    "title": "Notable deaths 2026",
+    "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-24T00:09:06+00:00"
+  },
+  {
+    "title": "Five of Clint Eastwood's essential films and how to watch them",
+    "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T17:53:00+00:00"
+  },
+  {
+    "title": "Farage to receive state-funded armed security after increase in threats",
+    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:53:24+00:00"
+  },
+  {
+    "title": "Burnham says government did not buckle in Stormont budget negotiations",
+    "summary": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T16:34:01+00:00"
+  },
+  {
+    "title": "£125m fund to reopen empty shops and buildings",
+    "summary": "Sixty English councils will be given government cash to reuse empty high street buildings.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqy889lv3pd8o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:51:18+00:00"
+  },
+  {
+    "title": "Church denies backing Reform UK by allowing filming",
+    "summary": "The political party's first Christmas advert is filmed at Holy Trinity Church, Deanshanger.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:29:45+00:00"
+  },
+  {
+    "title": "Pet owners given more information on vet costs as reforms kick in",
+    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T15:14:00+00:00"
+  },
+  {
+    "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+    "summary": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T13:38:37+00:00"
+  },
+  {
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T12:36:17+00:00"
+  },
+  {
+    "title": "Why new US chip controls will be all but impossible to enforce",
+    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T09:57:01+00:00"
+  },
+  {
+    "title": "Government to quash approval of large solar farm",
+    "summary": "Plans for a huge solar farm were approved in October, but the application is to be reconsidered.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T09:39:47+00:00"
+  },
+  {
+    "title": "Lily Collins hints Emily in Paris could return after final series",
+    "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T04:06:40+00:00"
+  },
+  {
+    "title": "In pictures: Clint Eastwood's life on screen and off",
+    "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T02:35:21+00:00"
+  },
+  {
+    "title": "Why TV prices are beating inflation",
+    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Technology",
+    "source": "BBC Technology",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-23T00:01:37+00:00"
   }
 ]\n
