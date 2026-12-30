@@ -1,5 +1,55 @@
 [
   {
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T07:09:20+00:00"
+  },
+  {
+    "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+    "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T06:20:15+00:00"
+  },
+  {
+    "title": "Where are Banksy's Spraycation artworks five years on?",
+    "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T05:22:45+00:00"
+  },
+  {
+    "title": "Adoption rights campaigner Philomena Lee dies",
+    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T05:07:00+00:00"
+  },
+  {
+    "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+    "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T05:02:01+00:00"
+  },
+  {
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
     "summary_type": "publisher_excerpt",
@@ -8,6 +58,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T03:43:45+00:00"
+  },
+  {
+    "title": "New video games and industry trends to watch in 2027",
+    "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T02:56:15+00:00"
   },
   {
     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
@@ -50,16 +110,6 @@
     "published_at": "2026-12-30T01:33:11+00:00"
   },
   {
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T01:21:28+00:00"
-  },
-  {
     "title": "The end of the world? Why some experts are worried - and others aren't",
     "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
     "summary_type": "publisher_excerpt",
@@ -70,14 +120,14 @@
     "published_at": "2026-12-30T01:03:49+00:00"
   },
   {
-    "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+    "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+    "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T00:47:02+00:00"
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T22:12:18+00:00"
   },
   {
     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -98,16 +148,6 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T20:30:00+00:00"
-  },
-  {
-    "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-    "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T17:48:33+00:00"
   },
   {
     "title": "Discount retailer Poundstretcher on brink of administration",
@@ -148,6 +188,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T13:52:30+00:00"
+  },
+  {
+    "title": "Guy Ritchie estate investigated over bird flu rule",
+    "summary": "Guy Ritchie's shooting estate faces bird flu rule breach allegations after feed spread on ground.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T13:51:11+00:00"
   },
   {
     "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
@@ -268,6 +318,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T01:41:10+00:00"
+  },
+  {
+    "title": "How Canada is turning its cultural hits into a soft power play",
+    "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-29T00:08:40+00:00"
   },
   {
     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
@@ -430,16 +490,6 @@
     "published_at": "2026-12-27T15:45:04+00:00"
   },
   {
-    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T13:34:38+00:00"
-  },
-  {
     "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
     "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
     "summary_type": "publisher_excerpt",
@@ -528,16 +578,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T09:50:53+00:00"
-  },
-  {
-    "title": "From call centre to composing music for Minecraft",
-    "summary": "Jee Choong says the experience of writing music for the world-famous game has been \"overwhelming\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwm2jjzd2yyjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T07:27:51+00:00"
   },
   {
     "title": "German voice actors who fear being dubbed out of existence by AI",
@@ -670,16 +710,6 @@
     "published_at": "2026-12-24T03:20:17+00:00"
   },
   {
-    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T03:00:39+00:00"
-  },
-  {
     "title": "Farage taxes not being investigated by HMRC, Reform UK says",
     "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
     "summary_type": "publisher_excerpt",
@@ -698,16 +728,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-24T00:09:06+00:00"
-  },
-  {
-    "title": "Five of Clint Eastwood's essential films and how to watch them",
-    "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T17:53:00+00:00"
   },
   {
     "title": "Farage to receive state-funded armed security after increase in threats",
@@ -778,25 +798,5 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-23T12:36:17+00:00"
-  },
-  {
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T09:57:01+00:00"
-  },
-  {
-    "title": "Government to quash approval of large solar farm",
-    "summary": "Plans for a huge solar farm were approved in October, but the application is to be reconsidered.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T09:39:47+00:00"
   }
 ]\n
