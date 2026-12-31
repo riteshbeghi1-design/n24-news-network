@@ -1,5 +1,35 @@
 [
   {
+    "title": "'The toughest year for Cubans' - BBC reports from Havana",
+    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T21:09:02+00:00"
+  },
+  {
+    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T20:15:31+00:00"
+  },
+  {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T18:59:27+00:00"
+  },
+  {
     "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
     "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
     "summary_type": "publisher_excerpt",
@@ -50,26 +80,6 @@
     "published_at": "2026-12-31T14:57:33+00:00"
   },
   {
-    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T14:55:56+00:00"
-  },
-  {
-    "title": "California's Rose Parade postponed for first time ever over relentless storm",
-    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T14:48:18+00:00"
-  },
-  {
     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
     "summary_type": "publisher_excerpt",
@@ -88,6 +98,16 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-31T12:06:55+00:00"
+  },
+  {
+    "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+    "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+    "published_at": "2026-12-31T12:00:00+00:00"
   },
   {
     "title": "Gaza and West Bank: Palestinians still facing death and violence",
@@ -178,16 +198,6 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-31T09:21:59+00:00"
-  },
-  {
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T08:35:33+00:00"
   },
   {
     "title": "Bet365 boss gets £276m payout but profits fall",
@@ -788,15 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T16:09:39+00:00"
-  },
-  {
-    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-    "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
-    "published_at": "2026-12-27T12:00:00+00:00"
   }
 ]\n
