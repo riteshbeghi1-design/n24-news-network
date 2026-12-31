@@ -1,13 +1,93 @@
 [
   {
-    "title": "Dozens feared dead after avalanche buries Kashmir village",
-    "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T12:33:17+00:00"
+  },
+  {
+    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T12:06:55+00:00"
+  },
+  {
+    "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+    "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+    "published_at": "2026-12-31T12:00:00+00:00"
+  },
+  {
+    "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T11:25:36+00:00"
+  },
+  {
+    "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+    "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T09:34:08+00:00"
+    "published_at": "2026-12-31T11:19:18+00:00"
+  },
+  {
+    "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T11:08:35+00:00"
+  },
+  {
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T10:52:37+00:00"
+  },
+  {
+    "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T10:26:02+00:00"
+  },
+  {
+    "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+    "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T10:11:44+00:00"
   },
   {
     "title": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -40,16 +120,6 @@
     "published_at": "2026-12-31T08:35:33+00:00"
   },
   {
-    "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-    "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T08:27:19+00:00"
-  },
-  {
     "title": "Bet365 boss gets £276m payout but profits fall",
     "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
     "summary_type": "publisher_excerpt",
@@ -70,16 +140,6 @@
     "published_at": "2026-12-31T07:20:23+00:00"
   },
   {
-    "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T06:49:42+00:00"
-  },
-  {
     "title": "Former Liberia vice-president ordered back to prison over drug charges",
     "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
     "summary_type": "publisher_excerpt",
@@ -88,16 +148,6 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-31T06:48:52+00:00"
-  },
-  {
-    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T06:32:41+00:00"
   },
   {
     "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
@@ -204,8 +254,8 @@
     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T17:50:01+00:00"
   },
@@ -254,8 +304,8 @@
     "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Entertainment",
+    "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T12:51:21+00:00"
   },
@@ -308,16 +358,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/ck9884z04z56o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T11:57:34+00:00"
-  },
-  {
-    "title": "Corsican crime figure shot dead in French Riviera",
-    "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T11:50:23+00:00"
   },
   {
     "title": "Resident investigated after eight killed in German building collapse",
@@ -758,45 +798,5 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T10:29:17+00:00"
-  },
-  {
-    "title": "Record rush to court before no-fault evictions ended",
-    "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T08:03:38+00:00"
-  },
-  {
-    "title": "England faces more water restrictions this summer unless heavy rain falls",
-    "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-27T05:08:33+00:00"
-  },
-  {
-    "title": "Boxing Day sales footfall down 11% year on year",
-    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-26T18:08:04+00:00"
-  },
-  {
-    "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-    "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "UN News",
-    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-    "published_at": "2026-12-26T12:00:00+00:00"
   }
 ]\n
