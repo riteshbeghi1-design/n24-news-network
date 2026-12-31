@@ -1,5 +1,55 @@
 [
   {
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T01:09:09+00:00"
+  },
+  {
+    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+    "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T00:07:05+00:00"
+  },
+  {
+    "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
+    "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T23:56:58+00:00"
+  },
+  {
+    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+    "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T23:00:43+00:00"
+  },
+  {
+    "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+    "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T22:00:12+00:00"
+  },
+  {
     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
     "summary_type": "publisher_excerpt",
@@ -8,6 +58,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T21:03:27+00:00"
+  },
+  {
+    "title": "Watch: On the ground in Cuba after US strikes",
+    "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-30T19:59:03+00:00"
   },
   {
     "title": "'Giant of Northern Soul' Russ Winstanley dies",
@@ -48,26 +108,6 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T18:35:33+00:00"
-  },
-  {
-    "title": "Ukrainians hope for respite ahead of new year ceasefire",
-    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T18:33:47+00:00"
-  },
-  {
-    "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T18:09:22+00:00"
   },
   {
     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -158,6 +198,36 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T12:51:21+00:00"
+  },
+  {
+    "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+    "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+    "published_at": "2026-12-30T12:00:00+00:00"
+  },
+  {
+    "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+    "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+    "published_at": "2026-12-30T12:00:00+00:00"
+  },
+  {
+    "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+    "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+    "published_at": "2026-12-30T12:00:00+00:00"
   },
   {
     "title": "Emma Watson completes Oxford Uni master's degree",
@@ -360,6 +430,46 @@
     "published_at": "2026-12-29T13:51:11+00:00"
   },
   {
+    "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+    "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+    "published_at": "2026-12-29T12:00:00+00:00"
+  },
+  {
+    "title": "Sudan: WFP reaches fewer people as funding falls short",
+    "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+    "published_at": "2026-12-29T12:00:00+00:00"
+  },
+  {
+    "title": "Security Council LIVE: US attack on Cuba",
+    "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+    "published_at": "2026-12-29T12:00:00+00:00"
+  },
+  {
+    "title": "Haitians want ‘future with hope’: UN deputy chief",
+    "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+    "published_at": "2026-12-29T12:00:00+00:00"
+  },
+  {
     "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
     "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
     "summary_type": "publisher_excerpt",
@@ -378,16 +488,6 @@
     "source": "BBC Culture",
     "source_url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-29T11:00:35+00:00"
-  },
-  {
-    "title": "How life changed for the people behind some of 2026's biggest online trends",
-    "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T09:13:35+00:00"
   },
   {
     "title": "Stories of Shakespeare theatre donors uncovered",
@@ -440,14 +540,54 @@
     "published_at": "2026-12-29T01:44:59+00:00"
   },
   {
-    "title": "Canada is turning its cultural hits into a soft power play",
-    "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T00:08:40+00:00"
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+    "published_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "title": "US military attack on Cuba violates international law says UN chief",
+    "summary": "The US military attack on Cuba during the early hours on Monday has been condemned by the UN Secretary-General, António Guterres, as a violation of international law.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+    "published_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+    "summary": "Increasing persecution of lesbian, gay, bisexual, transgender, queer and intersex people (LGBTIQ+) is a danger to all people, the UN High Commissioner for Human Rights said on Monday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+    "published_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "title": "UN envoy urges stronger protection for children caught in armed conflict",
+    "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169079",
+    "published_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "title": "12 reasons to be optimistic about global health in 2027",
+    "summary": "Despite conflicts, disasters and funding challenges that continue to affect the global health sector, 2026 has seen significant progress in preventing and treating diseases, saving lives and strengthening health systems, the UN World Health Organization (WHO) said.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+    "published_at": "2026-12-28T12:00:00+00:00"
   },
   {
     "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -530,6 +670,36 @@
     "published_at": "2026-12-27T16:09:39+00:00"
   },
   {
+    "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+    "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+    "published_at": "2026-12-27T12:00:00+00:00"
+  },
+  {
+    "title": "Escalating violence forces thousands to flee in Sudan",
+    "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+    "published_at": "2026-12-27T12:00:00+00:00"
+  },
+  {
+    "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+    "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+    "published_at": "2026-12-27T12:00:00+00:00"
+  },
+  {
     "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
     "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
     "summary_type": "publisher_excerpt",
@@ -568,6 +738,16 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-26T18:08:04+00:00"
+  },
+  {
+    "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+    "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "UN News",
+    "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
+    "published_at": "2026-12-26T12:00:00+00:00"
   },
   {
     "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
@@ -618,185 +798,5 @@
     "source": "BBC Technology",
     "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-25T14:01:20+00:00"
-  },
-  {
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T19:16:27+00:00"
-  },
-  {
-    "title": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T16:40:54+00:00"
-  },
-  {
-    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T15:28:06+00:00"
-  },
-  {
-    "title": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T14:25:11+00:00"
-  },
-  {
-    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T12:52:12+00:00"
-  },
-  {
-    "title": "Medal thieves are scum of the earth, MP Carns says",
-    "summary": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T12:32:28+00:00"
-  },
-  {
-    "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-    "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T10:01:04+00:00"
-  },
-  {
-    "title": "Drone restrictions introduced at over 150 UK defence sites",
-    "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T09:11:03+00:00"
-  },
-  {
-    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T03:20:17+00:00"
-  },
-  {
-    "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-    "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T01:50:32+00:00"
-  },
-  {
-    "title": "Notable deaths 2026",
-    "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-24T00:09:06+00:00"
-  },
-  {
-    "title": "Farage to receive state-funded armed security after increase in threats",
-    "summary": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T16:53:24+00:00"
-  },
-  {
-    "title": "Burnham says government did not buckle in Stormont budget negotiations",
-    "summary": "A deal was agreed on Tuesday when the Northern Ireland Executive accepted the government's offer of an extra £1.5bn in funding across three years.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T16:34:01+00:00"
-  },
-  {
-    "title": "Pet owners given more information on vet costs as reforms kick in",
-    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Business",
-    "source": "BBC Business",
-    "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T15:14:00+00:00"
-  },
-  {
-    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T12:36:17+00:00"
-  },
-  {
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T09:57:01+00:00"
-  },
-  {
-    "title": "Government to quash approval of large solar farm",
-    "summary": "Plans for a huge solar farm were approved in October, but the application is to be reconsidered.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T09:39:47+00:00"
-  },
-  {
-    "title": "Why TV prices are beating inflation",
-    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Technology",
-    "source": "BBC Technology",
-    "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-23T00:01:37+00:00"
   }
 ]\n
