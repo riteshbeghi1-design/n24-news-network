@@ -1,5 +1,15 @@
 [
   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T04:10:27+00:00"
+  },
+  {
     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
     "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
     "summary_type": "publisher_excerpt",
@@ -8,6 +18,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2027-01-01T02:52:11+00:00"
+  },
+  {
+    "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+    "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T02:07:11+00:00"
   },
   {
     "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -30,14 +50,14 @@
     "published_at": "2027-01-01T01:08:55+00:00"
   },
   {
-    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+    "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-31T23:49:15+00:00"
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-31T23:01:49+00:00"
   },
   {
     "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -620,36 +640,6 @@
     "published_at": "2026-12-29T12:00:00+00:00"
   },
   {
-    "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-    "summary": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T11:27:13+00:00"
-  },
-  {
-    "title": "How life changed for the people behind some of 2026's biggest online trends",
-    "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T09:13:35+00:00"
-  },
-  {
-    "title": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-    "summary": "Jesse Eisenberg writing The Debut for Julianne Moore was 'dumb'",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Entertainment",
-    "source": "BBC Culture",
-    "source_url": "https://www.bbc.co.uk/news/videos/cqevve3vdex7o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-29T06:24:15+00:00"
-  },
-  {
     "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
     "summary": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
     "summary_type": "publisher_excerpt",
@@ -798,5 +788,15 @@
     "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-27T18:22:24+00:00"
+  },
+  {
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Business",
+    "source": "BBC Business",
+    "source_url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "published_at": "2026-12-27T16:09:39+00:00"
   }
 ]\n
