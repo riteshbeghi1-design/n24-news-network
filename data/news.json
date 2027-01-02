@@ -1,5 +1,25 @@
 [
   {
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-02T09:33:32+00:00"
+  },
+  {
+    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Politics",
+    "source": "BBC Politics",
+    "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-02T07:31:51+00:00"
+  },
+  {
     "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
     "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
     "summary_type": "publisher_excerpt",
@@ -41,7 +61,7 @@
   },
   {
     "title": "Driven Durant challenges Rockets to win next game as skid reaches four",
-    "summary": "After Houston dropped its fourth straight game Friday, a 114-104 decision to the Dallas Mavericks, Kevin Durant quickly described the Rockets' next outing -- Sunday against the Cleveland Cavaliers -- as the club's most important game of the season.",
+    "summary": "After Houston dropped a 114-104 decision to depleted Dallas, Kevin Durant described the Rockets' next outing as their most important game of the season.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "Sports",
@@ -100,22 +120,12 @@
     "published_at": "2027-01-02T06:40:29+00:00"
   },
   {
-    "title": "What we know about US and Israel's latest strikes on Iran",
-    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
     "category": "World",
     "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T06:21:36+00:00"
-  },
-  {
-    "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-    "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
     "source_url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
     "published_at": "2027-01-02T06:01:22+00:00"
   },
@@ -190,16 +200,6 @@
     "published_at": "2027-01-02T02:33:52+00:00"
   },
   {
-    "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
-    "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
-    "source_url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-02T01:47:25+00:00"
-  },
-  {
     "title": "Watch guide: 10 must-see games in January",
     "summary": "From South Carolina-Texas on Jan. 3 to Michigan-USC on Jan. 30, these are the games that could impact March.",
     "summary_type": "publisher_excerpt",
@@ -250,16 +250,6 @@
     "published_at": "2027-01-02T00:43:58+00:00"
   },
   {
-    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2027-01-01T23:42:46+00:00"
-  },
-  {
     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
     "summary_type": "publisher_excerpt",
@@ -278,6 +268,16 @@
     "source": "BBC World",
     "source_url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2027-01-01T21:48:47+00:00"
+  },
+  {
+    "title": "Truck explosion in New York City injures eight people",
+    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "World",
+    "source": "BBC World",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T20:38:39+00:00"
   },
   {
     "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
@@ -418,6 +418,16 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "published_at": "2027-01-01T04:10:27+00:00"
+  },
+  {
+    "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+    "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+    "summary_type": "publisher_excerpt",
+    "ai_assisted": false,
+    "category": "Entertainment",
+    "source": "BBC Culture",
+    "source_url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+    "published_at": "2027-01-01T02:07:11+00:00"
   },
   {
     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -634,8 +644,8 @@
     "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
     "summary_type": "publisher_excerpt",
     "ai_assisted": false,
-    "category": "World",
-    "source": "BBC World",
+    "category": "Business",
+    "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-31T01:52:39+00:00"
   },
@@ -788,15 +798,5 @@
     "source": "BBC Business",
     "source_url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
     "published_at": "2026-12-30T10:47:35+00:00"
-  },
-  {
-    "title": "New UK-funded French task force to target small boat crossings from remote spots",
-    "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-    "summary_type": "publisher_excerpt",
-    "ai_assisted": false,
-    "category": "Politics",
-    "source": "BBC Politics",
-    "source_url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-    "published_at": "2026-12-30T08:27:38+00:00"
   }
 ]\n
